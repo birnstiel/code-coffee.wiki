@@ -23,6 +23,6 @@
 | **pandas**                          | general introduction                                                                                                | Kerstin?                       |
 | **Input and configuration files**   |                                                                                                                     |                                |
 | **ipyparallel**                     |                                                                                                                     | Til?                           |
-| **Python tidbits**                   | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 |                                |
+| **Python tidbits**                   | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                               |
 | **LaTeX related things**            | whatever people find useful. Examples: exam package                                                                 |                                |
 | **Slack***                          |                                                                                                                     |                                |
