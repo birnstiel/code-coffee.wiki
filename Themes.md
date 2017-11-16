@@ -10,7 +10,7 @@
 | **jupyter Hub?**                    |                                                                                                                     |                                |
 | **LRZ cloud computing**             |                                                                                                                     |                                |
 | **numba**                           | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian?                     |
-| **ctypes and cython                 | How to speed up your python code                                                                                    | Steffen?                       |
+| **ctypes and cython**                 | How to speed up your python code                                                                                    | Steffen?                       |
 | **Online Vizualization**            |                                                                                                                     | Someone from magneticum.org?   |
 | **Interactive visualization**       | `d3`, `glue` or related packages                                                                                    |                                |
 | **The atom editor**                 | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                            |
@@ -23,6 +23,6 @@
 | **pandas**                          | general introduction                                                                                                | Kerstin?                       |
 | **Input and configuration files**   |                                                                                                                     |                                |
 | **ipyparallel**                     |                                                                                                                     | Til?                           |
-| **Python tidbits*                   | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 |                                |
+| **Python tidbits**                   | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 |                                |
 | **LaTeX related things**            | whatever people find useful. Examples: exam package                                                                 |                                |
 | **Slack***                          |                                                                                                                     |                                |
