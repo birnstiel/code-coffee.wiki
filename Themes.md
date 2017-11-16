@@ -4,7 +4,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-The first meeting is scheduled on Nov. 27. The first topic will be selected via a Doodle poll.
+The first meeting is scheduled on Nov. 27. The first topic will be selected via a Doodle poll (can be found in the email to `alle` or ask Kerstin).
 
 
 ## Suggested Topics
