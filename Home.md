@@ -2,10 +2,10 @@ Welcome to the code-coffee wiki!
 
 ## Future Code Coffees
 
-The next date of code-coffee is **XXXX**.
+The next date of code-coffee is **November 27, 2017**. We meet at 2pm in the seminar room.
 
 The list of future code coffees and the topics can be found under [Themes](Themes).
 
 ## Mailing list
 
-To be added to our mailing list, go to **XXXX**
+To be added to our mailing list, go to [the mailing list website](http://club.usm.uni-muenchen.de/mailman/listinfo/code-coffee).
