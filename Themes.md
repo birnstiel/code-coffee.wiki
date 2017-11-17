@@ -22,9 +22,12 @@ The first meeting is scheduled on Nov. 27. The first topic will be selected via 
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                          |
 | **ipython widgets**               |                                                                                                                     |                              |
 | **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                                            |                              |
-| **reproducible science**          | Part1: git, Part2:  refactoring, and best practices                                                                 |                              |
+| **version control with git**      | how to use the version control software git                                                                         | David                        |
+| **reproducible science**          | refactoring, and best practices                                                                                     |                              |
+| **unit testing**                  | Test-driven development and unit-testing (e.g. unittest in python, googletest in C++)                               | David                        |
 | **Packaging in python**           |                                                                                                                     |                              |
-| **openMP**                        |                                                                                                                     |                              |
+| **openMP**                        |                                                                                                                     | David                        |
+| **OpenACC**                       |                                                                                                                     | David                        |
 | **MPI**                           |                                                                                                                     |                              |
 | **Makefiles**                     |                                                                                                                     |                              |
 | **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                                         | Kerstin/Til?                 |
@@ -34,5 +37,6 @@ The first meeting is scheduled on Nov. 27. The first topic will be selected via 
 | **Python tidbits**                | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                    |
 | **LaTeX related things**          | whatever people find useful. Examples: exam package                                                                 |                              |
 | **Slack & Flock***                |                                                                                                                     |                              |
+
 
 ## Previous Topics
