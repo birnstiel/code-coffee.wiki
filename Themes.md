@@ -14,7 +14,7 @@ The first topic will be selected via a Doodle poll (can be found in the email to
 | **jupyter & ipython**             | A general introduction to `ipython` and the `jupyter` notebooks: why and how to use them.                           | Til?                         |
 | **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                                       |                              |
 | **jupyter Hub?**                  |                                                                                                                     |                              |
-| **LRZ cloud computing**           |                                                                                                                     |                              |
+| **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)                        | Til                          |
 | **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian?                   |
 | **ctypes and cython**             | How to speed up your python code                                                                                    | Steffen?                     |
 | **Online Vizualization**          |                                                                                                                     | Someone from magneticum.org? |
