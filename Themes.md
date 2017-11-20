@@ -12,29 +12,29 @@ The first topic will be selected via a Doodle poll (can be found in the email to
 | Topic                             | Description                                                                                                         | Speaker                      |
 |:----------------------------------|:--------------------------------------------------------------------------------------------------------------------|:-----------------------------|
 | **ipython notebooks**             | A general introduction to `ipython` and the `jupyter` notebooks: why and how to use them.                           | Til                          |
-| **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                                       |                              |
-| **jupyterhub**                    | Setting up jupyterhub: going through the quickstart guide                                                           | Til                          |
-| **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)                        | Til                          |
 | **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian                    |
-| **ctypes and cython**             | How to speed up your python code                                                                                    | Steffen                      |
-| **Online Vizualization**          |                                                                                                                     | Someone from magneticum.org? |
-| **Interactive visualization**     | `d3`, `glue` or related packages                                                                                    |                              |
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                          |
-| **ipython widgets**               |                                                                                                                     |                              |
-| **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                                            |                              |
+| **pandas**                        | general introduction                                                                                                | Kerstin                      |
+| **ipyparallel**                   |                                                                                                                     | Til?                         |
+| **ctypes and cython**             | How to speed up your python code                                                                                    | Steffen                      |
+| **Python tidbits**                | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                    |
 | **version control with git**      | how to use the version control software git                                                                         | David                        |
-| **reproducible science**          | refactoring, and best practices                                                                                     |                              |
+| **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)                        | Til                          |
 | **unit testing**                  | Test-driven development and unit-testing (e.g. unittest in python, googletest in C++)                               | David                        |
-| **Packaging in python**           |                                                                                                                     |                              |
 | **openMP**                        |                                                                                                                     | David                        |
 | **OpenACC**                       |                                                                                                                     | David                        |
+| **Online Vizualization**          |                                                                                                                     | Someone from magneticum.org? |
+| **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                                         | Kerstin/Til?                 |
+| **jupyterhub**                    | Setting up jupyterhub: going through the quickstart guide                                                           | Til                          |
+| **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                                       |                              |
+| **Interactive visualization**     | `d3`, `glue` or related packages                                                                                    |                              |
+| **ipython widgets**               |                                                                                                                     |                              |
+| **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                                            |                              |
+| **reproducible science**          | refactoring, and best practices                                                                                     |                              |
+| **Packaging in python**           |                                                                                                                     |                              |
 | **MPI**                           |                                                                                                                     |                              |
 | **Makefiles**                     |                                                                                                                     |                              |
-| **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                                         | Kerstin/Til?                 |
-| **pandas**                        | general introduction                                                                                                | Kerstin                      |
 | **Input and configuration files** |                                                                                                                     |                              |
-| **ipyparallel**                   |                                                                                                                     | Til?                         |
-| **Python tidbits**                | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                    |
 | **LaTeX related things**          | whatever people find useful. Examples: exam package                                                                 |                              |
 | **Slack & Flock***                |                                                                                                                     |                              |
 
