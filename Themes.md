@@ -4,7 +4,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-The first topic will be selected via a Doodle poll (can be found in the email to `alle` or ask Kerstin).
+| Date              | Topic      | Description                                                          | Speaker |
+|:------------------|:-----------|:---------------------------------------------------------------------|:--------|
+| December 12, 2017 | **pandas** | general introduction to handling data with the python package pandas | Kerstin |
 
 
 ## Suggested Topics
@@ -14,7 +16,6 @@ The first topic will be selected via a Doodle poll (can be found in the email to
 | **ipython notebooks**             | A general introduction to `ipython` and the `jupyter` notebooks: why and how to use them.                           | Til                          |
 | **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian                    |
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                          |
-| **pandas**                        | general introduction                                                                                                | Kerstin                      |
 | **ipyparallel**                   |                                                                                                                     | Til?                         |
 | **ctypes and cython**             | How to speed up your python code                                                                                    | Steffen                      |
 | **Python tidbits**                | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                    |
