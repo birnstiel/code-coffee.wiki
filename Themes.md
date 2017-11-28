@@ -4,6 +4,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
+Unless otherwise announced, we meet at 11am in the seminar room.
+
 | Date              | Topic      | Description                                                          | Speaker |
 |:------------------|:-----------|:---------------------------------------------------------------------|:--------|
 | December 12, 2017 | **pandas** | general introduction to handling data with the python package pandas | Kerstin |
