@@ -4,16 +4,15 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date              | Topic      | Description                                                          | Speaker |
-|:------------------|:-----------|:---------------------------------------------------------------------|:--------|
-| December 12, 2017 | **pandas** | general introduction to handling data with the python package pandas | Kerstin |
+| Date                    | Topic      | Description                                                          | Speaker |
+|:------------------------|:-----------|:---------------------------------------------------------------------|:--------|
+| ?January 16 or 30, 2018 | **pandas** | general introduction to handling data with the python package pandas | Kerstin |
 
 
 ## Suggested Topics
 
 | Topic                             | Description                                                                                                         | Speaker                      |
 |:----------------------------------|:--------------------------------------------------------------------------------------------------------------------|:-----------------------------|
-| **ipython notebooks**             | A general introduction to `ipython` and the `jupyter` notebooks: why and how to use them.                           | Til                          |
 | **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian                    |
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                          |
 | **ipyparallel**                   |                                                                                                                     | Til?                         |
@@ -41,3 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 
 ## Previous Topics
+
+| Date              | Topic                 | Description                                   | Speaker | Material                                               |
+|:------------------|:----------------------|:----------------------------------------------|:--------|:-------------------------------------------------------|
+| December 12, 2017 | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro) |
