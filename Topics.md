@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date                    | Topic      | Description                                                          | Speaker |
 |:------------------------|:-----------|:---------------------------------------------------------------------|:--------|
-| **January 30, 2018** | **pandas or cython** | TBD | Kerstin |
+| **January 30, 2018** | either **pandas** or **cython** | TBD | TBD |
 
 
 ## Suggested Topics
