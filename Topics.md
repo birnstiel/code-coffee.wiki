@@ -42,5 +42,5 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date                 | Topic                 | Description                                   | Speaker | Material                                               |
 |:---------------------|:----------------------|:----------------------------------------------|:--------|:-------------------------------------------------------|
-| **January 30, 2018** | **pandas**            | introduction to the `pandas` package          | Kerstin |                                                        |
+| January 30, 2018 | **pandas**            | introduction to the `pandas` package          | Kerstin |                                                        |
 | December 12, 2017    | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro) |
