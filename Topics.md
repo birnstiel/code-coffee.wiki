@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date                    | Topic      | Description                                                          | Speaker |
 |:------------------------|:-----------|:---------------------------------------------------------------------|:--------|
-| **February 27, 2018** |  **ctypes & cython** |  | Steffen |
+| **February 27, 2018** |  **ctypes & cython** | How to speed up your python code  | Steffen |
 
 
 ## Suggested Topics
@@ -16,7 +16,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?                            | Sebastian                    |
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages.                 | Til                          |
 | **ipyparallel**                   |                                                                                                                     | Til?                         |
-| **ctypes and cython**             | How to speed up your python code                                                                                    | Steffen                      |
 | **Python tidbits**                | loading functions from a function name, recarrays, modern string formatting, zip, dictionaries, generators, Python3 | Kerstin+?                    |
 | **version control with git**      | how to use the version control software git                                                                         | David                        |
 | **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)                        | Til                          |
