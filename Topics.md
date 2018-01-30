@@ -4,9 +4,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date                    | Topic      | Description                                                          | Speaker |
-|:------------------------|:-----------|:---------------------------------------------------------------------|:--------|
-| **February 27, 2018** |  **ctypes & cython** | How to speed up your python code  | Steffen |
+| Date                  | Topic               | Description                      | Speaker |
+|:----------------------|:--------------------|:---------------------------------|:--------|
+| **February 27, 2018** | **ctypes & cython** | How to speed up your python code | Steffen |
 
 
 ## Suggested Topics
@@ -40,7 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Previous Topics
 
-| Date              | Topic                 | Description                                   | Speaker | Material                                               |
-|:------------------|:----------------------|:----------------------------------------------|:--------|:-------------------------------------------------------|
-| **January 30, 2018** |  **pandas** | introduction to the `pandas` package | Kerstin |
-| December 12, 2017 | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro) |
+| Date                 | Topic                 | Description                                   | Speaker | Material                                               |
+|:---------------------|:----------------------|:----------------------------------------------|:--------|:-------------------------------------------------------|
+| **January 30, 2018** | **pandas**            | introduction to the `pandas` package          | Kerstin |                                                        |
+| December 12, 2017    | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro) |
