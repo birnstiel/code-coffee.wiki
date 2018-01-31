@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date                  | Topic               | Description                      | Speaker |
 |:----------------------|:--------------------|:---------------------------------|:--------|
-| **March 13, 2018** | **ctypes & cython** | How to speed up your python code | Steffen |
+| **February 27, 2018** | **ctypes & cython** | How to speed up your python code | Steffen |
 
 
 ## Suggested Topics
