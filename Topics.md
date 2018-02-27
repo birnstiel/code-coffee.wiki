@@ -4,9 +4,11 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date                  | Topic               | Description                      | Speaker |
-|:----------------------|:--------------------|:---------------------------------|:--------|
-| **February 27, 2018** | **ctypes & cython** | How to speed up your python code | Steffen |
+| Date               | Topic                              | Description                                              | Speaker    |
+|:-------------------|:-----------------------------------|:---------------------------------------------------------|:-----------|
+| **March 13, 2018** | **git**                            | Learn how to use git and github to organize your project | David      |
+| **April 10, 2018** | **TBD**                            |                                                          |            |
+| **April 24, 2018** | **Python extending and embedding** | Speeding up your Python code with C extensions           | Michael W. |
 
 
 ## Suggested Topics
@@ -40,7 +42,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Previous Topics
 
-| Date                 | Topic                 | Description                                   | Speaker | Material                                               |
-|:---------------------|:----------------------|:----------------------------------------------|:--------|:-------------------------------------------------------|
-| January 30, 2018 | **pandas**            | introduction to the `pandas` package          | Kerstin | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/pandas_introduction.ipynb)                                                        |
-| December 12, 2017    | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro) |
+| Date              | Topic                 | Description                                   | Speaker | Material                                                                                                 |
+|:------------------|:----------------------|:----------------------------------------------|:--------|:---------------------------------------------------------------------------------------------------------|
+| February 27, 2018 | **ctypes & cython**   | How to speed up your python code              | Steffen |                                                                                                          |
+| January 30, 2018  | **pandas**            | introduction to the `pandas` package          | Kerstin | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/pandas_introduction.ipynb) |
+| December 12, 2017 | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro)                                                   |
