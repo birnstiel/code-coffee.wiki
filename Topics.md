@@ -44,6 +44,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                 | Description                                   | Speaker | Material                                                                                                 |
 |:------------------|:----------------------|:----------------------------------------------|:--------|:---------------------------------------------------------------------------------------------------------|
-| February 27, 2018 | **ctypes & cython**   | How to speed up your python code              | Steffen |                                                                                                          |
+| February 27, 2018 | **ctypes & cython**   | How to speed up your python code              | Steffen |  [code](https://github.com/birnstiel/code-coffee/tree/master/presentations/ctypes_cython)                                                                                                        |
 | January 30, 2018  | **pandas**            | introduction to the `pandas` package          | Kerstin | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/pandas_introduction.ipynb) |
 | December 12, 2017 | **ipython notebooks** | `ipython` notebooks: why and how to use them. | Til     | [notebook](https://github.com/birnstiel/jupyter-intro)                                                   |
