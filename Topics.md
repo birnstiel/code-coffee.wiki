@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date               | Topic                              | Description                                              | Speaker    |
 |:-------------------|:-----------------------------------|:---------------------------------------------------------|:-----------|
-| **April 10, 2018** | **TBD**                            |                                                          |            |
+| **April 10, 2018** | **Best Practices in Software Development and Design**                            |                  Most people working in Astronomy spend a considerable amount of their time developing software. I would like to present my personal view of best tips, tools and best practices to achieve better results from the software developing process. This talk is targeted for everyone who is spending lots of time developing code without having much formal training for doing this.                                        | Martin           |
 | **April 24, 2018** | **Python extending and embedding** | Speeding up your Python code with C extensions           | Michael W. |
 
 
