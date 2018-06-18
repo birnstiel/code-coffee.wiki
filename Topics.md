@@ -4,10 +4,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date               | Topic                              | Description                                    | Speaker    |
-|:-------------------|:-----------------------------------|:-----------------------------------------------|:-----------|
-| **May 22, 2018** | *TBD** |  | TBD |
-| **June 5, 2018** | *TBD** |  | TBD |
+| Date              | Topic        | Description                                 | Speaker     |
+|:------------------|:-------------|:--------------------------------------------|:------------|
+| **June 18, 2018** | *Gaspi/GPI** | A new F-/C-library for parallel programming | Oliver Zier |
 
 
 ## Suggested Topics
@@ -40,12 +39,12 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 
 ## Previous Topics
-| Date               | Topic                                                 | Description                                                                                   | Speaker    | Material                                                                                                           |
-|:-------------------|:------------------------------------------------------|:----------------------------------------------------------------------------------------------|:-----------|:-------------------------------------------------------------------------------------------------------------------|
-| **April 10, 2018** | **Best Practices in Software Development and Design** | Tips, tools and best practices to achieve better results from the software developing process | Martin     | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/software_development) |
-| March 13, 2018     | **git**                                               | Learn how to use git and github to organize your project                                      | David      | [slides](https://github.com/birnstiel/code-coffee/blob/master/presentations/GitTutorial.pdf)                       |
-| February 27, 2018  | **ctypes & cython**                                   | How to speed up your python code                                                              | Steffen    | [code](https://github.com/birnstiel/code-coffee/tree/master/presentations/ctypes_cython)                           |
-| January 30, 2018   | **pandas**                                            | introduction to the `pandas` package                                                          | Kerstin    | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/pandas_introduction.ipynb)           |
-| December 12, 2017  | **ipython notebooks**                                 | `ipython` notebooks: why and how to use them.                                                 | Til        | [notebook](https://github.com/birnstiel/jupyter-intro)                                                             |
-| April 24, 2018     | **Python extending and embedding**                    | Speeding up your Python code with C extensions                                                | Michael W. |                                                                                                                    |
-| May 8, 2018        | **Debugging und Unit Testing**                        | Intro to pdbg and pytest                                                                      | Joerg D.   | https://github.com/joergdietrich/Code-Coffee-2018-05-08                                                            |
+| Date               | Topic                                                 | Description                                              | Speaker    | Material                                                                                                           |
+|:-------------------|:------------------------------------------------------|:---------------------------------------------------------|:-----------|:-------------------------------------------------------------------------------------------------------------------|
+| **April 10, 2018** | **Best Practices in Software Development and Design** | Tips, tools and best practices for software developing   | Martin     | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/software_development) |
+| March 13, 2018     | **git**                                               | Learn how to use git and github to organize your project | David      | [slides](https://github.com/birnstiel/code-coffee/blob/master/presentations/GitTutorial.pdf)                       |
+| February 27, 2018  | **ctypes & cython**                                   | How to speed up your python code                         | Steffen    | [code](https://github.com/birnstiel/code-coffee/tree/master/presentations/ctypes_cython)                           |
+| January 30, 2018   | **pandas**                                            | introduction to the `pandas` package                     | Kerstin    | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/pandas_introduction.ipynb)           |
+| December 12, 2017  | **ipython notebooks**                                 | `ipython` notebooks: why and how to use them.            | Til        | [notebook](https://github.com/birnstiel/jupyter-intro)                                                             |
+| April 24, 2018     | **Python extending and embedding**                    | Speeding up your Python code with C extensions           | Michael W. |                                                                                                                    |
+| May 8, 2018        | **Debugging und Unit Testing**                        | Intro to pdbg and pytest                                 | Joerg D.   | https://github.com/joergdietrich/Code-Coffee-2018-05-08                                                            |
