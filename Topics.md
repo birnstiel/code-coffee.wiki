@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic        | Description                                 | Speaker     |
 |:------------------|:-------------|:--------------------------------------------|:------------|
-| **June 18, 2018** | *Gaspi/GPI** | A new F-/C-library for parallel programming | Oliver Zier |
+| **June 19, 2018** | *Gaspi/GPI** | A new F-/C-library for parallel programming | Oliver Zier |
 
 
 ## Suggested Topics
