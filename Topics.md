@@ -4,9 +4,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date    | Topic   | Description | Speaker |
-|:--------|:--------|:------------|:--------|
-| **TBD** | **TBD** | TBD         | TBD     |
+| Date     | Topic     | Description                             | Speaker          |
+|:---------|:----------|:----------------------------------------|:-----------------|
+| **3.7.** | **Numba** | How to (not) speed up python with numba | Sebastian S.     |
 
 
 ## Suggested Topics
