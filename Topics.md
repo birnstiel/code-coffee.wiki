@@ -13,11 +13,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Topic                             | Description                                                                                         | Speaker                      |
 |:----------------------------------|:----------------------------------------------------------------------------------------------------|:-----------------------------|
-| **numba**                         | How to speed up slow python code easily with `numba`. How to make sth. numba-compatible?            | Sebastian                    |
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages. | Til                          |
 | **ipyparallel**                   |                                                                                                     | Til?                         |
 | **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
-| **version control with git**      | how to use the version control software git                                                         | David                        |
 | **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)        | Til                          |
 | **unit testing**                  | Test-driven development and unit-testing (e.g. unittest in python, googletest in C++)               | David                        |
 | **openMP**                        |                                                                                                     | David                        |
@@ -42,6 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                              | Speaker      | Material                                                                                                                      |
 |:------------------|:------------------------------------------------------|:---------------------------------------------------------|:-------------|:------------------------------------------------------------------------------------------------------------------------------|
+| July 27, 2018	    | **CUDA**			  			    | Introduction to GPU programming with CUDA		       | Korbinian H. | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_07_17_cuda)                 |		
 | July 3, 2018      | **Numba**                                             | How to (not) speed up python with numba                  | Sebastian S. | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_07_03_numba)                |
 | June 19, 2018     | **Gaspi/GPI**                                         | Intro to a new F-/C-library for parallel programming     | Oliver Z.    | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_06_19_gaspi)                |
 | May 8, 2018       | **Debugging und Unit Testing**                        | Intro to pdbg and pytest                                 | Joerg D.     | [code and slides](https://github.com/joergdietrich/Code-Coffee-2018-05-08)                                                    |
