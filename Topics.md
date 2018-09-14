@@ -4,9 +4,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date | Topic | Description | Speaker |
-|:-----|:------|:------------|:--------|
-| ?    | ?     | ?           | ?       |
+| Date          | Topic                 | Description | Speaker  |
+|:--------------|:----------------------|:------------|:---------|
+| Sept 25, 2018 | ?                     | ?           | ?        |
+| Oct 23, 2018  | Desgin Patters in OOP | ?           | David H. |
+| Nov 6, 2018   | ?                     | ?           | ?        |
+| Nov 20, 2018  | ?                     | ?           | ?        |
+| Dec 4, 2018   | ?                     | ?           | ?        |
+| Dec 18, 2018  | ?                     | ?           | ?        |
 
 
 ## Suggested Topics
