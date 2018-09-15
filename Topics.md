@@ -23,9 +23,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | **ipyparallel**                   |                                                                                                     | Til?                         |
 | **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
 | **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)        | Til                          |
-| **unit testing**                  | Test-driven development and unit-testing (e.g. unittest in python, googletest in C++)               | David                        |
 | **openMP**                        |                                                                                                     | David                        |
-| **OpenACC**                       |                                                                                                     | David                        |
 | **Online Vizualization**          |                                                                                                     | Someone from magneticum.org? |
 | **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                         | Kerstin/Til?                 |
 | **jupyterhub**                    | Setting up jupyterhub: going through the quickstart guide                                           | Til                          |
