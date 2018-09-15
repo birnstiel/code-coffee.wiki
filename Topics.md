@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | (Oct 16, 2018) | ?                     | ?                                               | ?               |
 | Oct 23, 2018   | Python3               | Cool features and how to get there from Python2 | Joerg D.        |
 | Nov 6 , 2018   | Desgin Patters in OOP | ?                                               | David H.        |
-| Nov 20, 2018   | Julia 1.0             | ?                                               | Manuel B. (MPE) |
+| Nov 20, 2018   | Julia 1.0             | The future of scientific computing              | Manuel B. (MPE) |
 | Dec 4, 2018    | ?                     | ?                                               | ?               |
 | Dec 18, 2018   | ?                     | ?                                               | ?               |
 
