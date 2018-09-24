@@ -9,7 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Sept 25, 2018  | OpenACC                             | ?                                                              | Antonio R.                                |   |
 | (Oct 16, 2018) | ?                                   | ?                                                              | ?                                         |   |
 | Oct 23, 2018   | Python3                             | Cool features and how to get there from Python2                | Joerg D.                                  |   |
-| Nov 6 , 2018   | Desgin Patters in OOP               | ?                                                              | David H.                                  |   |
+| Nov 6, 2018    | Desgin Patters in OOP               | ?                                                              | David H.                                  |   |
 | Nov 20, 2018   | Julia 1.0                           | The future of scientific computing                             | Manuel B. (MPE)                           |   |
 | Dec 4, 2018    | Software Engineering Best Practices | Overview of practices and tools helpful in and out of academia | Alexander Bartl, Maximilian Imgrund (TNG) |   |
 | Dec 18, 2018   | ?                                   | ?                                                              | ?                                         |   |
