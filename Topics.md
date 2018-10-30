@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date          | Topic                               | Description                                                    | Speaker                                   |   |
 |:--------------|:------------------------------------|:---------------------------------------------------------------|:------------------------------------------|---|
 | Sept 25, 2018 | OpenACC                             | ?                                                              | Antonio R.                                |   |
-| Nov 6, 2018   | Desgin Patters in OOP               | ?                                                              | David H.                                  |   |
+| Nov 6, 2018   | Design Patters in OOP               | ?                                                              | David H.                                  |   |
 | Nov 20, 2018  | Python3                             | Cool features and how to get there from Python2                | Joerg D.                                  |   |
 | Dec 4, 2018   | Software Engineering Best Practices | Overview of practices and tools helpful in and out of academia | Alexander Bartl, Maximilian Imgrund (TNG) |   |
 | Dec 18, 2018  | no code coffee                      | ?                                                              | ?                                         |   |
