@@ -6,8 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date          | Topic                               | Description                                                    | Speaker                                   |   |
 |:--------------|:------------------------------------|:---------------------------------------------------------------|:------------------------------------------|---|
-| Nov 27, 2018  | Python3                             | Cool features and how to get there from Python2                | Joerg D.                                  |   |
-| Dec 4, 2018   | Software Engineering Best Practices | Overview of practices and tools helpful in and out of academia | Alexander Bartl, Maximilian Imgrund (TNG) |   |
 | Jan 29, 2019  | Wielding the Power of C++11         | -                                                              | Martin K.                                 |   |
 | Feb 12, 2019  | Julia 1.0                           | The future of scientific computing                             | Manuel B. (MPE)                           |   |
 
@@ -41,6 +39,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                              | Speaker      | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:---------------------------------------------------------|:-------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Dec 4, 2018   | Software Engineering Best Practices | Overview of practices and tools helpful in and out of academia | Alexander Bartl, Maximilian Imgrund (TNG) |   |
+| Nov 27, 2018  | Python3                             | Cool features and how to get there from Python2                | Joerg D.                                  |   |
 | Nov 6, 2018       | **Design Patterns in OOP**                            | -                                                        | David H.     | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_11_06_Design_Patterns_in_OOP) |
 | Sept 25, 2018     | **OpenACC**                                           | -                                                        | Antonio R.   |                                                                                                                                 |
 | July 27, 2018     | **CUDA**                                              | Introduction to GPU programming with CUDA                | Korbinian H. | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_07_17_cuda)                   |
