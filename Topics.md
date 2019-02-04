@@ -29,8 +29,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                            |                              |
 | **reproducible science**          | refactoring, and best practices                                                                     |                              |
 | **Packaging in python**           |                                                                                                     |                              |
-| **MPI**                           |                                                                                                     |                              |
-| **Makefiles**                     |                                                                                                     |                              |
+| **MPI**                           |                                                                                                     | Laszlo                             |
+| **HDF5**                           |                                                                                                     | Laszlo                             |
+| **Makefiles**                     |                                                                                                     | Laszo                             |
 | **Input and configuration files** |                                                                                                     |                              |
 | **LaTeX related things**          | whatever people find useful. Examples: exam package                                                 |                              |
 | **Slack & Flock***                |                                                                                                     |                              |
