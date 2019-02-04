@@ -7,6 +7,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date         | Topic         | Description                        | Speaker         |  |
 |:-------------|:--------------|:-----------------------------------|:----------------|:-|
 | Feb 12, 2019 | **Julia 1.0** | The future of scientific computing | Manuel B. (MPE) |  |
+| Feb 26, 2019 | **No Code Coffee** | –/– | –/– |  |
+| Mar 12, 2019 | **Matplotlib and python tidbits** | How to make nice plots with matplotlib or "Why is the script I copied from the internet doing what it's supposed to do." | Stefan Heigl |  |
 
 
 ## Suggested Topics
