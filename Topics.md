@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic         | Description                        | Speaker         |  |
 |:-------------|:--------------|:-----------------------------------|:----------------|:-|
-| Feb 12, 2019 | **Julia** | A Fresh Approach to Scientific Computing | Manuel B. & Ludwig B. |  |
 | Feb 26, 2019 | –/– | **No Code Coffee** | –/– |  |
 | Mar 12, 2019 | **Matplotlib and python tidbits** | How to make nice plots with matplotlib or "Why is the script I copied from the internet doing what it's supposed to do." | Stefan H. |  |
 
@@ -41,6 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                    | Speaker                                   | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:---------------------------------------------------------------|:------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Feb 12, 2019 | **Julia** | A Fresh Approach to Scientific Computing | Manuel B. & Ludwig B. |  |
 | Jan 29, 2019      | **Wielding the Power of C++11**                       | -                                                              | Martin K.                                 | [slides and example code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2019_01_28_c++11.tgz)              |
 | Dec 4, 2018       | **Software Engineering Best Practices**               | Overview of practices and tools helpful in and out of academia | Alexander Bartl, Maximilian Imgrund (TNG) |                                                                                                                                 |
 | Nov 27, 2018      | **Python3**                                           | Cool features and how to get there from Python2                | Joerg D.                                  |                                                                                                                                 |
