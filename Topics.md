@@ -6,8 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic | Description        | Speaker |  |
 |:-------------|:------|:-------------------|:--------|:-|
-| Mar 26, 2019 | **Parallelizing Code with OpenMP** | A short introduction to OpenMP based on
-source code examples | Johann Weber |  |
+| Mar 26, 2019 | **Parallelizing Code with OpenMP** | A short introduction to OpenMP based on source code examples | Johann Weber |  |
 
 
 ## Suggested Topics
