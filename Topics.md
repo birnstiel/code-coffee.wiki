@@ -6,7 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date        | Topic               | Description                                | Speaker       |  |
 |:------------|:--------------------|:-------------------------------------------|:--------------|:-|
-| May 7, 2019 | **Neural Networks** | Quickstart to Neural Networks (with Keras) | Matías Gárate |  |
+| May 5, 2020 | **Anaconda/Miniconda** | Creating environments with Anaconda/Miniconda | Stefan Heigl |  |
+| May 12, 2020 | **Atom/VSCode** | Remotely working with Atom and VSCode | Ludwig Böss |  |
 
 
 ## Suggested Topics
@@ -39,7 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
-| Apr 7, 2019 | **Jupyter Notebooks** | Remotely using Jupyter Notebooks | Til Birnstiel | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_01_remote_jupyter_notebooks/remote_jupyter.ipynb)  |
+| Apr 7, 2020 | **Jupyter Notebooks** | Remotely using Jupyter Notebooks | Til Birnstiel | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_01_remote_jupyter_notebooks/remote_jupyter.ipynb)  |
 | May 7, 2019 | **Neural Networks** | Quickstart to Neural Networks (with Keras) | Matías Gárate |  |
 | Apr 9, 2019 | **Flask & Dash** | Creating interactive plots for websites | Ludwig Böss |  |
 | Mar 26, 2019      | **Parallelizing Code with OpenMP**                    | A short introduction to OpenMP based on source code examples | Johann Weber               | [slides](https://github.com/birnstiel/code-coffee/tree/master/presentations/2019_03_26-OpenMP.pdf), [code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2019_03_26-OpenMP.zip)                             |
