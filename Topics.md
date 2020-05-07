@@ -4,10 +4,10 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date         | Topic                  | Description                                   | Speaker       |
-|:-------------|:-----------------------|:----------------------------------------------|:--------------|
-| May 5, 2020  | **Anaconda/Miniconda** | Creating environments with Anaconda/Miniconda | Stefan Heigl  |
-| May 12, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss   |
+| Date         | Topic                  | Description                                   | Speaker         |
+|:-------------|:-----------------------|:----------------------------------------------|:----------------|
+| May 19, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss     |
+| Jun 02, 2020 | **Screen/Tmux**        | Terminal multiplexer & session manager        | Manuel Behrendt |
 
 
 ## Suggested Topics
