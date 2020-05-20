@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                  | Description                                   | Speaker         |
 |:-------------|:-----------------------|:----------------------------------------------|:----------------|
-| May 19, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss     |
 | Jun 02, 2020 | **Screen/Tmux**        | Terminal multiplexer & session manager        | Manuel Behrendt |
 
 
@@ -40,6 +39,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| May 19, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss     | [Handout](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_05_19-AtomVSCode.pdf), [Video](https://cast.itunes.uni-muenchen.de/clips/WheRgrJMCW/vod/online.html) |
 | May 5, 2020 | **Python environments** | Virtual Environments for Python | Stefan Heigl  | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_05_05_conda.ipynb), [Video](https://cast.itunes.uni-muenchen.de/clips/Ax6YRUs9qV/vod/online.html) |
 | Apr 7, 2020 | **Jupyter Notebooks** | Remotely using Jupyter Notebooks | Til Birnstiel | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_01_remote_jupyter_notebooks/remote_jupyter.ipynb), [Video](https://cast.itunes.uni-muenchen.de/clips/awxNazCl1F/vod/online.html)  |
 | May 7, 2019 | **Neural Networks** | Quickstart to Neural Networks (with Keras) | Matías Gárate |  |
