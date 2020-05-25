@@ -7,6 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date         | Topic                  | Description                                   | Speaker         |
 |:-------------|:-----------------------|:----------------------------------------------|:----------------|
 | Jun 02, 2020 | **Screen/Tmux**        | Terminal multiplexer & session manager        | Manuel Behrendt |
+| Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) |
 
 
 ## Suggested Topics
