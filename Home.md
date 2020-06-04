@@ -6,4 +6,4 @@ The list of future code coffees and the topics can be found under [Topics](Topic
 
 ## Mailing list
 
-To be added to our mailing list, go to [the mailing list website](http://club.usm.uni-muenchen.de/mailman/listinfo/code-coffee).
+To be added to our mailing list, go to [the mailing list website](http://www.usm.uni-muenchen.de/mailman/listinfo/code-coffee).
