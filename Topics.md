@@ -8,6 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:-------------|:------------------------|:-----------------------------------------------|:------------------------------------|
 | Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ | Sebastian Stammler & Til Birnstiel  |
 | Jul 14, 2020 | **Docker**              | Containers for virtual operating systems       | Michał Drzał (Sybilla Technologies) |
+| Aug 11, 2020 | **Jenkins**             | Continuous integration tool                    | David Hubber                        |
 
 
 ## Suggested Topics
