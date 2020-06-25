@@ -4,9 +4,10 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date         | Topic                   | Description                                   | Speaker         |
-|:-------------|:------------------------|:----------------------------------------------|:----------------|
-| Jun 30, 2020 | **Using LRZ Resources** | A typical development iteration in a nutshell | Sebastian Stammler & Til Birnstiel |
+| Date         | Topic                   | Description                                    | Speaker                             |
+|:-------------|:------------------------|:-----------------------------------------------|:------------------------------------|
+| Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ | Sebastian Stammler & Til Birnstiel  |
+| Jul 14, 2020 | **Docker**              | Containers for virtual operating systems       | Michał Drzał (Sybilla Technologies) |
 
 
 ## Suggested Topics
