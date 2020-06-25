@@ -4,9 +4,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date         | Topic                  | Description                                   | Speaker         |
-|:-------------|:-----------------------|:----------------------------------------------|:----------------|
-| Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) |
+| Date         | Topic                   | Description                                   | Speaker         |
+|:-------------|:------------------------|:----------------------------------------------|:----------------|
+| Jun 30, 2020 | **Using LRZ Resources** | A typical development iteration in a nutshell | Sebastian Stammler & Til Birnstiel |
 
 
 ## Suggested Topics
@@ -39,6 +39,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_16_Scrum.pdf) |
 | Jun 02, 2020 | **Tmux**               | Terminal multiplexer & session manager        | Manuel Behrendt | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_presentation.pdf), [Materials (zip)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_materials.zip), [Video](https://cast.itunes.uni-muenchen.de/clips/sq2AKMLXCS/vod/online.html) |
 | May 19, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss     | [Handout](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_05_19-AtomVSCode.pdf), [Video](https://cast.itunes.uni-muenchen.de/clips/WheRgrJMCW/vod/online.html) |
 | May 5, 2020 | **Python environments** | Virtual Environments for Python | Stefan Heigl  | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_05_05_conda.ipynb), [Video](https://cast.itunes.uni-muenchen.de/clips/Ax6YRUs9qV/vod/online.html) |
