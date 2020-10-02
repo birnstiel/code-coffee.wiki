@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                   | Description                                       | Speaker                             |
 |:-------------|:------------------------|:--------------------------------------------------|:------------------------------------|
-| Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ    | Sebastian Stammler & Til Birnstiel  |
 | Jul 14, 2020 | **Docker**              | Containers for virtual operating systems          | Michał Drzał (Sybilla Technologies) |
 | Jul 28, 2020 | **Julia**               | Parallelisation and Package develompment in Julia | Ludwig Böss                         |
 | Aug 11, 2020 | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
@@ -42,6 +41,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ | Sebastian Stammler & Til Birnstiel | [Repository (Github)](https://github.com/stammler/Code_Coffee_LRZ_Resources), [Video](https://cast.itunes.uni-muenchen.de/clips/2Zkcsyzt4y/vod/online.html) |
 | Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_16_Scrum.pdf) |
 | Jun 02, 2020 | **Tmux**               | Terminal multiplexer & session manager        | Manuel Behrendt | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_presentation.pdf), [Materials (zip)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_materials.zip), [Video](https://cast.itunes.uni-muenchen.de/clips/sq2AKMLXCS/vod/online.html) |
 | May 19, 2020 | **Atom/VSCode**        | Remotely working with Atom and VSCode         | Ludwig Böss     | [Handout](https://github.com/birnstiel/code-coffee/blob/master/presentations/2020_05_19-AtomVSCode.pdf), [Video](https://cast.itunes.uni-muenchen.de/clips/WheRgrJMCW/vod/online.html) |
