@@ -6,7 +6,9 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                   | Description                                       | Speaker                             |
 |:-------------|:------------------------|:--------------------------------------------------|:------------------------------------|
-| TBD | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
+| TBD          | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
+| TBD          | **Simframe**            | Python framework for scientific simulations       | Sebastian Stammler                  |
+| TBD          | **Travis**              | Continuous integration service                    | Ludwig Böss                         |
 
 
 ## Suggested Topics
