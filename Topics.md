@@ -6,8 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                   | Description                                       | Speaker                             |
 |:-------------|:------------------------|:--------------------------------------------------|:------------------------------------|
-| Jul 28, 2020 | **Julia**               | Parallelisation and Package develompment in Julia | Ludwig Böss                         |
-| Aug 11, 2020 | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
+| TBD | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
 
 
 ## Suggested Topics
@@ -17,7 +16,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages. | Til                          |
 | **ipyparallel**                   |                                                                                                     | Til?                         |
 | **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
-| **LRZ cloud computing**           | How to create your own virtual machine in the LRZ cloud (and make it host jupyter notebooks)        | Til                          |
 | **openMP**                        |                                                                                                     | David                        |
 | **Online Vizualization**          |                                                                                                     | Someone from magneticum.org? |
 | **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                         | Kerstin/Til?                 |
@@ -40,6 +38,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jul 28, 2020 | **Julia**               | Parallelisation and Package develompment in Julia | Ludwig Böss                         | [Repository (Github)](https://github.com/LudwigBoess/CodeCoffee.jl), [Recording](https://cast.itunes.uni-muenchen.de/clips/3k8wYR5SUo/vod/online.html) |
 | Jul 14, 2020 | **Docker**              | Containers for virtual operating systems          | Michał Drzał (Sybilla Technologies) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_07_14_docker.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/mTLDl6H6lW/vod/online.html) |
 | Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ | Sebastian Stammler & Til Birnstiel | [Repository (Github)](https://github.com/stammler/Code_Coffee_LRZ_Resources), [Recording](https://cast.itunes.uni-muenchen.de/clips/2Zkcsyzt4y/vod/online.html) |
 | Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_16_Scrum.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/AUMZUymXEW/vod/online.html) |
