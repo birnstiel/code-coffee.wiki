@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                   | Description                                       | Speaker                             |
 |:-------------|:------------------------|:--------------------------------------------------|:------------------------------------|
-| Jul 14, 2020 | **Docker**              | Containers for virtual operating systems          | Michał Drzał (Sybilla Technologies) |
 | Jul 28, 2020 | **Julia**               | Parallelisation and Package develompment in Julia | Ludwig Böss                         |
 | Aug 11, 2020 | **Jenkins**             | Continuous integration tool                       | David Hubber                        |
 
@@ -41,6 +40,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jul 14, 2020 | **Docker**              | Containers for virtual operating systems          | Michał Drzał (Sybilla Technologies) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_07_14_docker.pdf), [Video](https://cast.itunes.uni-muenchen.de/clips/mTLDl6H6lW/vod/online.html) |
 | Jun 30, 2020 | **Using LRZ Resources** | Overview of the Computing Resources at the LRZ | Sebastian Stammler & Til Birnstiel | [Repository (Github)](https://github.com/stammler/Code_Coffee_LRZ_Resources), [Video](https://cast.itunes.uni-muenchen.de/clips/2Zkcsyzt4y/vod/online.html) |
 | Jun 16, 2020 | **v_normal x80**       | A typical development iteration in a nutshell | Alexander Arth & Maximilian Imgrund (TNG) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_16_Scrum.pdf) |
 | Jun 02, 2020 | **Tmux**               | Terminal multiplexer & session manager        | Manuel Behrendt | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_presentation.pdf), [Materials (zip)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_06_02_tmux/2020-06-02_tmux_materials.zip), [Video](https://cast.itunes.uni-muenchen.de/clips/sq2AKMLXCS/vod/online.html) |
