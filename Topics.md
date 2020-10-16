@@ -4,13 +4,13 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date         | Topic                         | Description                                       | Speaker                             |
-|:-------------|:------------------------------|:--------------------------------------------------|:------------------------------------|
-| Oct 20, 2020 | **USM Computers**             | Introduction to the USM Computer Systems          | Keith Butler                        |
-| Nov 3, 2020  | **Simframe**                  | Framework for scientific simulations              | Sebastian Stammler                  |
-| Nov 17, 2020 | **Docker**                    | Continuous integration tool                       | David Hubber                        |
-| Dec 1, 2020  | **Travis**                    | Continuous integration service                    | Ludwig Böss                         |
-| Dec 15, 2020 | **Python Packaging and PyPI** |                                                   | Til Birnstiel                       |
+| Date         | Topic                       | Description                                       | Speaker                             |
+|:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
+| Oct 20, 2020 | **USM Computers**           | Introduction to the USM Computer Systems          | Keith Butler                        |
+| Nov 3, 2020  | **Simframe**                | Framework for scientific simulations              | Sebastian Stammler                  |
+| Nov 17, 2020 | **Docker**                  | Continuous integration tool                       | David Hubber                        |
+| Dec 1, 2020  | **Travis**                  | Continuous integration service                    | Ludwig Böss                         |
+| Dec 15, 2020 | **Python Packaging & PyPI** |                                                   | Til Birnstiel                       |
 
 
 ## Suggested Topics
