@@ -17,22 +17,19 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Topic                             | Description                                                                                         | Speaker                      |
 |:----------------------------------|:----------------------------------------------------------------------------------------------------|:-----------------------------|
-| **The atom editor**               | General introduction to atom, a modern editor for all needs. Also: presenting my favorite packages. | Til                          |
 | **ipyparallel**                   |                                                                                                     | Til?                         |
 | **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
-| **openMP**                        |                                                                                                     | David                        |
+| **openMP**                        |                                                                                                     | |
 | **Online Vizualization**          |                                                                                                     | Someone from magneticum.org? |
 | **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                         | Kerstin/Til?                 |
-| **jupyterhub**                    | Setting up jupyterhub: going through the quickstart guide                                           | Til                          |
 | **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                       |                              |
 | **Interactive visualization**     | `d3`, `glue` or related packages                                                                    |                              |
 | **ipython widgets**               |                                                                                                     |                              |
 | **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                            |                              |
 | **reproducible science**          | refactoring, and best practices                                                                     |                              |
-| **Packaging in python**           |                                                                                                     |                              |
-| **MPI**                           |                                                                                                     | Laszlo                       |
-| **HDF5**                          |                                                                                                     | Laszlo                       |
-| **Makefiles**                     |                                                                                                     | Laszo                        |
+| **MPI**                           |                                                                                                     | |
+| **HDF5**                          |                                                                                                     | |
+| **Makefiles**                     |                                                                                                     | |
 | **Input and configuration files** |                                                                                                     |                              |
 | **LaTeX related things**          | whatever people find useful. Examples: exam package                                                 |                              |
 | **Slack & Flock***                |                                                                                                     |                              |
