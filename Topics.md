@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Nov 3, 2020  | **Simframe**                | Framework for scientific simulations              | Sebastian Stammler                  |
 | Nov 17, 2020 | **Docker**                  | Continuous integration tool                       | David Hubber                        |
 | Dec 1, 2020  | **Travis**                  | Continuous integration service                    | Ludwig Böss                         |
 | Dec 15, 2020 | **Python Packaging & PyPI** |                                                   | Til Birnstiel                       |
@@ -38,6 +37,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Nov 3, 2020  | **Simframe**                | Framework for scientific simulations              | Sebastian Stammler                  | [Documentation with Notebooks](https://simframe.rtfd.io/), [Recording](https://cast.itunes.uni-muenchen.de/clips/FBYzKJzcU1/vod/online.html) |
 | Oct 20, 2020 | **USM Computers**       | Introduction to the USM Computer Systems          | Keith Butler                        | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_10_20_USM_computers.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/KselgZVha6/vod/online.html) |
 | Jul 28, 2020 | **Julia**               | Parallelisation and Package develompment in Julia | Ludwig Böss                         | [Repository (Github)](https://github.com/LudwigBoess/CodeCoffee.jl), [Recording](https://cast.itunes.uni-muenchen.de/clips/3k8wYR5SUo/vod/online.html) |
 | Jul 14, 2020 | **Docker**              | Containers for virtual operating systems          | Michał Drzał (Sybilla Technologies) | [Presentation (pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_07_14_docker.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/mTLDl6H6lW/vod/online.html) |
