@@ -7,6 +7,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
 | Dec 15, 2020 | **Python Packaging & PyPI** |                                                   | Til Birnstiel                       |
+| Jan 12, 2021 | **Building Websites**       |                                                   | Απόστολος Ζορμπάς                   |
+| Jan 26, 2021 | **Makefiles**               | A brief introduction into makefiles               | Sebastian Stammler                  |
 
 
 ## Suggested Topics
