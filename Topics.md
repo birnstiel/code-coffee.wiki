@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Dec 1, 2020  | **GitHub Actions**          | Continuous integration service                    | Ludwig Böss                         |
 | Dec 15, 2020 | **Python Packaging & PyPI** |                                                   | Til Birnstiel                       |
 
 
@@ -36,6 +35,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Dec 1, 2020  | **GitHub Actions**          | Continuous integration service                    | Ludwig Böss                         | [Repository](https://github.com/LudwigBoess/code_coffee_ci_python_test), [Recording](https://cast.itunes.uni-muenchen.de/clips/jECD6Llp12/vod/online.html) |
 | Nov 17, 2020 | **Jenkins**                 | Continuous integration tool                       | David Hubber                        | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_11_17_jenkins.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pMOornQHGK/vod/online.html) |
 | Nov 3, 2020  | **Simframe**                | Framework for scientific simulations              | Sebastian Stammler                  | [Documentation](https://simframe.rtfd.io/), [Notebooks](https://github.com/stammler/simframe/tree/master/examples), [Recording](https://cast.itunes.uni-muenchen.de/clips/FBYzKJzcU1/vod/online.html) |
 | Oct 20, 2020 | **USM Computers**       | Introduction to the USM Computer Systems          | Keith Butler                        | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_10_20_USM_computers.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/KselgZVha6/vod/online.html) |
