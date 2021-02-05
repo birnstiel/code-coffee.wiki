@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Jan 26, 2021 | **Counting pairs using C++ and openmp**               |                | Martin Kerscher                     |
 | Feb  9, 2021 | **Makefiles**               | A brief introduction into makefiles               | Sebastian Stammler                  |
 
 
@@ -36,7 +35,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
-| Jan 12, 2021 | **Building Websites**       | Building websites using Wordpress                 | Απόστολος Ζορμπάς                   | [Presentation](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_12_building_websites.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/0WKR6mnnks/vod/online.html) |
+| Jan 26, 2021 | **Counting pairs using C++ and openmp** |                                       | Martin Kerscher                     | [Presentation (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_26_counting_pairs_openmp/2021_01_26_counting_pairs_openmp.pdf), [Material (.tar.gz)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_26_counting_pairs_openmp/2021_01_26_counting_pairs_openmp.tar.gz), [Recording](https://cast.itunes.uni-muenchen.de/clips/SYBb5ckISD/vod/online.html) |
+| Jan 12, 2021 | **Building Websites**       | Building websites using Wordpress                 | Apostolos Zormpas                   | [Presentation](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_12_building_websites.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/0WKR6mnnks/vod/online.html) |
 | Dec 15, 2020 | **Python Packaging & PyPI** |                                                   | Til Birnstiel                       | [Presentation](https://birnstiel.github.io/myfuncs/), [Repository](https://github.com/birnstiel/myfuncs/), [Recording](https://cast.itunes.uni-muenchen.de/clips/R6F2UtN374/vod/online.html) |
 | Dec 1, 2020  | **GitHub Actions**          | Continuous integration service                    | Ludwig Böss                         | [Repository](https://github.com/LudwigBoess/code_coffee_ci_python_test), [Recording](https://cast.itunes.uni-muenchen.de/clips/jECD6Llp12/vod/online.html) |
 | Nov 17, 2020 | **Jenkins**                 | Continuous integration tool                       | David Hubber                        | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2020_11_17_jenkins.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pMOornQHGK/vod/online.html) |
