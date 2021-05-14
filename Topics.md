@@ -6,8 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-
-| May 18, 2021 | **Python 3**                | Introducing new features in Python 3               | Stefan Heigl                  |
+| May 18, 2021 | **Python 3**                | Classes in Python 3                               | Stefan Heigl                        |
+| Jun 1, 2021  | **Raspberry Pi**            |                                                   | Claus Goessl                        |
 
 
 ## Suggested Topics
