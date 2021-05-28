@@ -6,8 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| May 18, 2021 | **Python 3**                | Classes in Python 3                               | Stefan Heigl                        |
-| Jun 1, 2021  | **Raspberry Pi**            |                                                   | Claus Goessl                        |
+| Jun 1, 2021  | **Raspberry Pi**            | Preparing a Raspberry Pi 4 netboot                | Claus Goessl                        |
+| Jun 15, 2021 | **Astropy**                 | Introduction to Astropy                           | Levi Walls                          |
 
 
 ## Suggested Topics
@@ -36,6 +36,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| May 18, 2021 | **Python Classes            | A class on Python classes                         | Stefan Heigl                        | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2021_05_18_pythonclasses.ipynb), [Recording]() |
 | May  4, 2021 | **Differential Equations & Machine Learning**               | Reducing the computational cost of solving systems of differential equations via machine learning               | Tommaso Grassi                      | [Presentation](https://raw.githubusercontent.com/birnstiel/code-coffee/master/presentations/2021_05_04_latent_ODE.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/gWAwmNYcdk/vod/online.html) |
 | Feb  9, 2021 | **Makefiles**               | A brief introduction into makefiles               | Sebastian Stammler                  | [Tutorial](https://makefiletutorial.com/), [Recording](https://cast.itunes.uni-muenchen.de/clips/cPG8ys7Fdq/vod/online.html) |
 | Jan 26, 2021 | **Counting pairs using C++ and openmp** |                                       | Martin Kerscher                     | [Presentation (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_26_counting_pairs_openmp/2021_01_26_counting_pairs_openmp.pdf), [Material (.tar.gz)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_01_26_counting_pairs_openmp/2021_01_26_counting_pairs_openmp.tar.gz), [Recording](https://cast.itunes.uni-muenchen.de/clips/SYBb5ckISD/vod/online.html) |
