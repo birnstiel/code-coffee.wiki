@@ -6,7 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Jun 15, 2021 | **Astropy**                 | Introduction to Astropy                           | Levi Walls                          |
+| Jul 27, 2021 | **Python**                  | New features in Python                            | Levi Walls                          |
+| Aug 10, 2021 | **JWST**                    | Synthetic observations with JWST                  | Raphael Franz                       |
 
 
 ## Suggested Topics
