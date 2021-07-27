@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Jul 27, 2021 | **Python**                  | New features in Python                            | Levi Walls                          |
 | Aug 10, 2021 | **JWST**                    | Synthetic observations with JWST                  | Raphael Franz                       |
 
 
@@ -36,6 +35,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jul 27, 2021 | **Python**                  | Python's concurrent.futures                       | Levi Walls                          | [Presentation](https://raw.githubusercontent.com/birnstiel/code-coffee/master/presentations/2021_07_27_concurrent_futures/2021_07_27_concurrent_futures.pdf), [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2021_07_27_concurrent_futures/2021_07_27_concurrent_futures.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/9OeP9kzwDl/vod/online.html) |
 | Jul 13, 2021 | **VSCode**                  | Working remotely on the USM systems               | Ludwig Böss                         | [Handout](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_07_13_VSCode.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/MWcN4ZpoHU/vod/online.html) |
 | Jun 15, 2021 | **Astropy**                 | Introduction to Astropy                           | Levi Walls                          | [Presentation](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_06_15_astropy.pdf), [Workshop](https://github.com/astropy/astropy-workshop), [Recording](https://cast.itunes.uni-muenchen.de/clips/trvQCKYkRs/vod/online.html) |
 | Jun 1, 2021  | **Raspberry Pi**            | Preparing a Raspberry Pi 4 netboot                | Claus Gössl                         | [Presentation](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_06_01_raspberry_pi_netboot.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/HyVMT66eI7/vod/online.html) |
