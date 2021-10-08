@@ -6,7 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Aug 10, 2021 | **JWST**                    | Synthetic observations with JWST                  | Raphael Franz                       |
+| Oct 12, 2021 | **JWST**                    | Synthesizing observations for JWST NIRCam         | Raphael Franz                       |
+| Oct 26, 2021 | **pytest**                  | Unit Tests and Code Coverage with Python          | Sebastian Stammler                  |
 
 
 ## Suggested Topics
