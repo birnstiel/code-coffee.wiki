@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
 | Oct 26, 2021 | **pytest**                  | Unit Tests and Code Coverage with Python          | Sebastian Stammler                  |
-| Nov 16, 2021 | **gcc**                     | Profiling with gcc compilers                      | Vignes Vaikundaraman                |
+| Nov 16, 2021 | **gcc**                     | Profiling with gcc compilers                      | Vignesh Vaikundaraman               |
 
 
 ## Suggested Topics
