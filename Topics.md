@@ -8,6 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
 | Oct 26, 2021 | **pytest**                  | Unit Tests and Code Coverage with Python          | Sebastian Stammler                  |
 | Nov 16, 2021 | **gcc**                     | Profiling with gcc compilers                      | Vignesh Vaikundaraman               |
+| Nov 30, 2021 | **SciPy**                   | Introduction to the SciPy package                 | Sandro Paetzold                     |
 
 
 ## Suggested Topics
