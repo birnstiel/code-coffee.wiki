@@ -9,7 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 16, 2021 | **gcc**                     | Profiling with gcc compilers                      | Vignesh Vaikundaraman               |
 | Nov 31, 2021 | **Agile Working**           | TBA                                               | TNG                                 |
 | Dec 14, 2021 | **SciPy**                   | Introduction to the SciPy package                 | Sandro Paetzold                     |
-| Jan xx, 2022 | **Julia**                   | TBA                                               | Ludwig Böss                         |
+| Jan 11, 2022 | **Julia**                   | TBA                                               | Ludwig Böss                         |
 | Jan xx, 2022 | **Python**                  | High Performance Python                           | Valentin Ziel                       |
 
 
