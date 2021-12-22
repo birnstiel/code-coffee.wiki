@@ -6,8 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Nov 30, 2021 | **Agile Working**           | TBA                                               | TNG                                 |
-| Dec 14, 2021 | **SciPy**                   | Introduction to the SciPy package                 | Sandro Paetzold                     |
 | Jan 11, 2022 | **Julia**                   | TBA                                               | Ludwig Böss                         |
 | Jan 25, 2022 | **Python**                  | High Performance Python                           | Valentin Ziel                       |
 
@@ -38,6 +36,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Dec 14, 2021 | **SciPy**                   | Introduction to the SciPy package                 | Sandro Paetzold                     | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2021_12_14_introduction_to_scipy.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/MkmxfnfWyR/vod/online.html) |
+| Nov 30, 2021 | **Agile Working**           |                                                   | TNG                                 |
 | Nov 16, 2021 | **gcc**                     | Profiling with gcc compilers                      | Vignesh Vaikundaraman               | [Presentation](https://raw.githubusercontent.com/birnstiel/code-coffee/master/presentations/2021_11_16_profiling_tools_for_gcc.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/p8y0fRYXlG/vod/online.html) |
 | Oct 26, 2021 | **pytest**                  | Unit Tests and Code Coverage in Python            | Sebastian Stammler                  | [Recording](https://cast.itunes.uni-muenchen.de/clips/q2QehpQfyW/vod/online.html), [Additional Repository](https://github.com/xoquon/pytest) |
 | Oct 12, 2021 | **JWST**                    | Synthesizing observations for JWST NIRCam         | Raphael Franz                       | [Presentation](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_10_12_NIRCam/2021_10_12_NIRCam.pdf), [Material](https://github.com/birnstiel/code-coffee/raw/master/presentations/2021_10_12_NIRCam/2021_10_12_NIRCam.zip), [Recording](https://cast.itunes.uni-muenchen.de/clips/wHQNFgPB7M/vod/online.html) |
