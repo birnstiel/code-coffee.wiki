@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                       | Description                                       | Speaker                             |
 |:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| Jan 25, 2022 | **Python**                  | High Performance Python                           | Valentin Ziel                       |
+| TBA          | **TBA**                     | TBA                                               | TBA                                 |
 
 
 ## Suggested Topics
@@ -35,6 +35,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jan 25, 2022 | **Python**                  | High Performance Python                           | Valentin Ziel                       | [Repository](https://github.com/xoquon/performance), [Recording]() |
 | Jan 11, 2022 | **Julia**                   | Introduction to Juli                              | Ludwig Böss                         | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2022_01_11_julia.ipynb), [Material (.tar)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2022_01_11_julia.tar), [Recording](https://cast.itunes.uni-muenchen.de/clips/MepY4QZ5g1/vod/online.html) |
 | Dec 14, 2021 | **SciPy**                   | Introduction to SciPy                             | Sandro Paetzold                     | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2021_12_14_introduction_to_scipy.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/MkmxfnfWyR/vod/online.html) |
 | Nov 30, 2021 | **Agile Working**           |                                                   | TNG                                 |
