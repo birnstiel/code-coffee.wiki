@@ -4,9 +4,16 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date         | Topic                       | Description                                       | Speaker                             |
-|:-------------|:----------------------------|:--------------------------------------------------|:------------------------------------|
-| TBA          | **TBA**                     | TBA                                               | TBA                                 |
+| Date         | Topic                                                | Speaker                             |
+|:-------------|:-----------------------------------------------------|:------------------------------------|
+| May 3rd      | Don't be an idiot: An introduction to Cupy and Torch | Eric Pellegrini                     |
+| May 17th     | Numba                                                | Stephan Vladutescu-Zopp             |
+| May 31st     | Ctypes/Cython                                        | Steffen Hagstotz                    |
+| June 14th    | Software Licenses                                    | Sebastian Stammler                  |
+| June 28th    | TBA                                                  | TBA                                 |
+| July 12th    | TBA                                                  | TBA                                 |
+| July 26th    | TBA                                                  | TBA                                 |
+
 
 
 ## Previous Topics
