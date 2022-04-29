@@ -9,28 +9,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | TBA          | **TBA**                     | TBA                                               | TBA                                 |
 
 
-## Suggested Topics
-
-| Topic                             | Description                                                                                         | Speaker                      |
-|:----------------------------------|:----------------------------------------------------------------------------------------------------|:-----------------------------|
-| **ipyparallel**                   |                                                                                                     | Til?                         |
-| **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
-| **openMP**                        |                                                                                                     | |
-| **Online Vizualization**          |                                                                                                     | Someone from magneticum.org? |
-| **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                         | Kerstin/Til?                 |
-| **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                       |                              |
-| **Interactive visualization**     | `d3`, `glue` or related packages                                                                    |                              |
-| **ipython widgets**               |                                                                                                     |                              |
-| **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                            |                              |
-| **reproducible science**          | refactoring, and best practices                                                                     |                              |
-| **MPI**                           |                                                                                                     | |
-| **HDF5**                          |                                                                                                     | |
-| **Makefiles**                     |                                                                                                     | |
-| **Input and configuration files** |                                                                                                     |                              |
-| **LaTeX related things**          | whatever people find useful. Examples: exam package                                                 |                              |
-| **Slack & Flock***                |                                                                                                     |                              |
-
-
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
@@ -84,3 +62,25 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | February 27, 2018 | **ctypes & cython**                                   | How to speed up your python code                             | Steffen                    | [code](https://github.com/birnstiel/code-coffee/tree/master/presentations/2018_02_27_ctypes_cython)                             |
 | January 30, 2018  | **pandas**                                            | introduction to the `pandas` package                         | Kerstin                    | [notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2018_01_30_pandas_introduction.ipynb)             |
 | December 12, 2017 | **ipython notebooks**                                 | `ipython` notebooks: why and how to use them.                | Til                        | [notebook](https://github.com/birnstiel/jupyter-intro)                                                                          |
+
+
+## Suggested Topics
+
+| Topic                             | Description                                                                                         | Speaker                      |
+|:----------------------------------|:----------------------------------------------------------------------------------------------------|:-----------------------------|
+| **ipyparallel**                   |                                                                                                     | Til?                         |
+| **Python tidbits**                | loading functions, recarrays, string formatting, zip, dictionaries, generators,                     | Kerstin+?                    |
+| **openMP**                        |                                                                                                     | |
+| **Online Vizualization**          |                                                                                                     | Someone from magneticum.org? |
+| **Locally available services**    | owncloud, gitlab, github-educational account, adobe connect                                         | Kerstin/Til?                 |
+| **python & Lectures**             | How to use `python` or notebooks in your lectures or for exercises, or exams.                       |                              |
+| **Interactive visualization**     | `d3`, `glue` or related packages                                                                    |                              |
+| **ipython widgets**               |                                                                                                     |                              |
+| **computing resources**           | (queuing systems, LRZ, nice, nohup, ...)                                                            |                              |
+| **reproducible science**          | refactoring, and best practices                                                                     |                              |
+| **MPI**                           |                                                                                                     | |
+| **HDF5**                          |                                                                                                     | |
+| **Makefiles**                     |                                                                                                     | |
+| **Input and configuration files** |                                                                                                     |                              |
+| **LaTeX related things**          | whatever people find useful. Examples: exam package                                                 |                              |
+| **Slack & Flock***                |                                                                                                     |                              |
