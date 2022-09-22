@@ -18,7 +18,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
-| July 26th, 2022 | Jax | Gradient-based Bayesian Inference with JAX | Brett Morris | [Repository](https://github.com/bmorris3/jax-code-coffee), [Recording]() |
+| July 26th, 2022 | Jax | Gradient-based Bayesian Inference with JAX | Brett Morris | [Repository](https://github.com/bmorris3/jax-code-coffee), [Recording](https://cast.itunes.uni-muenchen.de/clips/V8cY5UpAfp/vod/online.html) |
 | July 12th, 2022 | ParaView | An Introduction to data visualization with ParaView | Sandro Paetzold | [Recording](https://cast.itunes.uni-muenchen.de/clips/tBfVLpasVu/vod/online.html) |
 | June 28th, 2022 | Euclid | The Euclid ecosystem for software development and data processing | Martin Kümmel | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2022_06_28_euclid.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/cWbIaGIvZw/vod/online.html) |
 | June 14th, 2022 | Software Licenses | Why your software needs licenses | Sebastian Stammler | [Recording](https://cast.itunes.uni-muenchen.de/clips/RpGbFxwJRl/vod/online.html) |
