@@ -6,21 +6,19 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date         | Topic                                                | Speaker                             |
 |:-------------|:-----------------------------------------------------|:------------------------------------|
-| May 3rd      | Don't be an idiot: An introduction to Cupy and Torch | Eric Pellegrini                     |
-| May 17th     | Numba                                                | Stephan Vladutescu-Zopp             |
-| May 31st     | Ctypes/Cython                                        | Steffen Hagstotz                    |
-| June 14th    | Software Licenses                                    | Sebastian Stammler                  |
-| June 28th    | TBA                                                  | TBA                                 |
-| July 12th    | TBA                                                  | TBA                                 |
-| July 26th    | TBA                                                  | TBA                                 |
-
+| Oct 18th     | TBA                                                  | TBA                                 |
+| Nov 15th     | TBA                                                  | TBA                                 |
+| Nov 29th     | TBA                                                  | TBA                                 |
+| Dec 13th     | TBA                                                  | TBA                                 |
+| Jan 10th     | TBA                                                  | TBA                                 |
+| Jan 24th     | TBA                                                  | TBA                                 |
 
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
-| July 26th, 2022 | Jax | Gradient-based Bayesian Inference with JAX | Brett Morris | [Recording]() |
+| July 26th, 2022 | Jax | Gradient-based Bayesian Inference with JAX | Brett Morris | [Repository](https://github.com/bmorris3/jax-code-coffee), [Recording]() |
 | July 12th, 2022 | ParaView | An Introduction to data visualization with ParaView | Sandro Paetzold | [Recording](https://cast.itunes.uni-muenchen.de/clips/tBfVLpasVu/vod/online.html) |
 | June 28th, 2022 | Euclid | The Euclid ecosystem for software development and data processing | Martin Kümmel | [Recording](https://cast.itunes.uni-muenchen.de/clips/cWbIaGIvZw/vod/online.html) |
 | June 14th, 2022 | Software Licenses | Why your software needs licenses | Sebastian Stammler | [Recording](https://cast.itunes.uni-muenchen.de/clips/RpGbFxwJRl/vod/online.html) |
