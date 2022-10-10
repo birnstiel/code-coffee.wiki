@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Oct 18th, 2022 | TBA                                                  | TBA                                 |
+| Oct 18th, 2022 | Introduction to Julia                                | Ludwig Böss                         |
 | Nov 15th, 2022 | Git                                                  | Christian Rab                       |
 | Nov 29th, 2022 | Machine Learning I                                   | Sebastian Stammler                  |
 | Dec 13th, 2022 | Machine Learning II: Neural Nets                     | Thomas Pfeil                        |
