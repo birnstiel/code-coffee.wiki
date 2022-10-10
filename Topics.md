@@ -12,6 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Dec 13th, 2022 | Machine Learning II: Neural Nets                     | Thomas Pfeil                        |
 | Jan 10th, 2023 | Julia                                                | Ludwig Böss                         |
 | Jan 24th, 2023 | TBA                                                  | TBA                                 |
+| Feb  7th, 2023 | Pickle (Serialization in Pyton)                      | Martin Kerscher                     |
 
 
 ## Previous Topics
