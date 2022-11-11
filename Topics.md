@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
 | Nov 15th, 2022 | Migrating from SVN to Git                            | Christian Rab                       |
-| Nov 29th, 2022 | Machine Learning I                                   | Sebastian Stammler                  |
+| Nov 29th, 2022 | Machine Learning I: Introduction                     | Sebastian Stammler                  |
 | Dec 13th, 2022 | Machine Learning II: Neural Nets                     | Thomas Pfeil                        |
 | Jan 10th, 2023 | Building interactive online dashboards in Julia      | Ludwig Böss                         |
 | Jan 24th, 2023 | Stefan Heigl                                         | TBA                                 |
