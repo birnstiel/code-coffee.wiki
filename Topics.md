@@ -12,7 +12,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Jan 10th, 2023 | Building interactive online dashboards in Julia      | Ludwig Böss                         |
 | Jan 24th, 2023 | Stefan Heigl                                         | TBA                                 |
 | Feb  7th, 2023 | Pickle (Serialization in Pyton)                      | Martin Kerscher                     |
-| Feb 21st, 2023 | TBA                                                  | TBA                                 |
 
 
 ## Previous Topics
