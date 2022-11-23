@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Nov 15th, 2022 | Migrating from SVN to Git                            | Christian Rab                       |
 | Nov 29th, 2022 | Machine Learning I: Introduction                     | Sebastian Stammler                  |
 | Dec 13th, 2022 | Machine Learning II: Neural Nets                     | Thomas Pfeil                        |
 | Jan 10th, 2023 | Building interactive online dashboards in Julia      | Ludwig Böss                         |
@@ -18,6 +17,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Nov 15th, 2022  | Git | Migrating from SVN to Git                            | Christian Rab                       | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2022_11_15_svn_to_git.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/tO32U8p2VO/vod/online.html) |
 | Oct 18th, 2022  | Julia | Introduction to Julia | Ludwig Böss | [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2022_10_25_introduction_to_julia), [Recording](https://cast.itunes.uni-muenchen.de/clips/gi4vrMjpkm/vod/online.html) |
 | July 26th, 2022 | Jax | Gradient-based Bayesian Inference with JAX | Brett Morris | [Repository](https://github.com/bmorris3/jax-code-coffee), [Recording](https://cast.itunes.uni-muenchen.de/clips/V8cY5UpAfp/vod/online.html) |
 | July 12th, 2022 | ParaView | An Introduction to data visualization with ParaView | Sandro Paetzold | [Recording](https://cast.itunes.uni-muenchen.de/clips/tBfVLpasVu/vod/online.html) |
