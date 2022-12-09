@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Dec 13th, 2022 | Machine Learning II: Neural Networks                 | Thomas Pfeil                        |
+| Dec 13th, 2022 | Machine Learning II: PyTorch                         | Elena Hoemann &Thomas Pfeil         |
 | Jan 10th, 2023 | Building interactive online dashboards in Julia      | Ludwig Böss                         |
 | Jan 24th, 2023 | Stefan Heigl                                         | TBA                                 |
 | Feb  7th, 2023 | Pickle (Serialization in Pyton)                      | Martin Kerscher                     |
