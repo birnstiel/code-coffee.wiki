@@ -6,16 +6,16 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Dec 13th, 2022 | Machine Learning II: PyTorch                         | Elena Hoemann &Thomas Pfeil         |
-| Jan 10th, 2023 | Building interactive online dashboards in Julia      | Ludwig Böss                         |
-| Jan 24th, 2023 | Stefan Heigl                                         | TBA                                 |
-| Feb  7th, 2023 | Pickle (Serialization in Pyton)                      | Martin Kerscher                     |
+| Jan 24th, 2023 | Memoization                                          | Stefan Heigl                        |
+| Feb  7th, 2023 | Moodle                                               | Nico Hamaus / Jochen Weller         |
 
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jan 10th, 2023 | Plotly.js        | Interactive plots for your website | Ludwig Böss | [Recording](https://cast.itunes.uni-muenchen.de/clips/9mng1Rbqxw/vod/online.html) |
+| Dec 13th, 2022 | Machine Learning | PyTorch | Elena Hoemann / Thomas Pfeil | [Recording](https://cast.itunes.uni-muenchen.de/clips/NnXSjHRLGh/vod/online.html) |
 | Nov 29th, 2022 | Machine Learning | Introduction | Sebastian Stammler                  | [Repository](https://github.com/stammler/ml_intro), [Recording](https://cast.itunes.uni-muenchen.de/clips/MEkfhabTY6/vod/online.html) |
 | Nov 15th, 2022  | Git | Migrating from SVN to Git                            | Christian Rab                       | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2022_11_15_svn_to_git.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/tO32U8p2VO/vod/online.html) |
 | Oct 18th, 2022  | Julia | Introduction to Julia | Ludwig Böss | [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2022_10_25_introduction_to_julia), [Recording](https://cast.itunes.uni-muenchen.de/clips/gi4vrMjpkm/vod/online.html) |
