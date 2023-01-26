@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Jan 24th, 2023 | Memoization                                          | Stefan Heigl                        |
 | Feb  7th, 2023 | Moodle                                               | Nico Hamaus / Jochen Weller         |
 
 
@@ -14,6 +13,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jan 24th, 2023 | Memoization | How to speed up often called functions  | Stefan Heigl | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_01_24_memoization.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/a17tLTtELs/vod/online.html) |
 | Jan 10th, 2023 | Plotly.js        | Interactive plots for your website | Ludwig Böss | [Recording](https://cast.itunes.uni-muenchen.de/clips/9mng1Rbqxw/vod/online.html) |
 | Dec 13th, 2022 | Machine Learning | PyTorch | Elena Hoemann / Thomas Pfeil | [Recording](https://cast.itunes.uni-muenchen.de/clips/NnXSjHRLGh/vod/online.html) |
 | Nov 29th, 2022 | Machine Learning | Introduction | Sebastian Stammler                  | [Repository](https://github.com/stammler/ml_intro), [Recording](https://cast.itunes.uni-muenchen.de/clips/MEkfhabTY6/vod/online.html) |
