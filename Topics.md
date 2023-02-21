@@ -6,13 +6,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| Feb  7th, 2023 | Moodle                                               | Nico Hamaus / Jochen Weller         |
+| TBA            | TBA                                                  | TBA                                 |
 
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Feb  7th, 2023 | Moodle | Implenting and running courses via LMU Moodle | Nico Hamaus / Jochen Weller         | [Recording](https://cast.itunes.uni-muenchen.de/clips/TG1seZVDSk/vod/online.html) |
 | Jan 24th, 2023 | Memoization | How to speed up often called functions  | Stefan Heigl | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_01_24_memoization.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/a17tLTtELs/vod/online.html) |
 | Jan 10th, 2023 | Plotly.js        | Interactive plots for your website | Ludwig Böss | [Recording](https://cast.itunes.uni-muenchen.de/clips/9mng1Rbqxw/vod/online.html) |
 | Dec 13th, 2022 | Machine Learning | PyTorch | Elena Hoemann / Thomas Pfeil | [Recording](https://cast.itunes.uni-muenchen.de/clips/NnXSjHRLGh/vod/online.html) |
