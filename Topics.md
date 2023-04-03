@@ -6,7 +6,13 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| TBA            | TBA                                                  | TBA                                 |
+| April 18th     | TBA                                                  | TBA                                 |
+| May 16th       | Pickle /Serialization                                | Martin Kerscher                     |
+| May 30th       | TBA                                                  | TBA                                 |
+| June 13th      | TBA                                                  | TBA                                 |
+| June 27th      | TBA                                                  | TBA                                 |
+| July 11th      | TBA                                                  | TBA                                 |
+| July 25th      | TBA                                                  | TBA                                 |
 
 
 ## Previous Topics
