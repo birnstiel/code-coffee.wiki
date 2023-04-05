@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 16th       | Pickle/Serialization                                 | Martin Kerscher                     |
 | May 30th       | Visualization                                        | Luca Sala                           |
 | June 13th      | Augmented Reality on Science Posters                 | Tommaso Grassi                      |
-| June 27th      | TBA                                                  | TBA                                 |
+| June 27th      | OpenMP                                               | Tommy Chi Ho Lau                    |
 | July 11th      | TBA                                                  | TBA                                 |
 | July 25th      | TBA                                                  | TBA                                 |
 
