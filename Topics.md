@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| April 18th     | TBA                                                  | TBA                                 |
+| April 18th     | Python command line programs with Click              | Sebastian Stammler                  |
 | May 16th       | Pickle/Serialization                                 | Martin Kerscher                     |
 | May 30th       | Visualization                                        | Luca Sala                           |
 | June 13th      | Augmented Reality on Science Posters                 | Tommaso Grassi                      |
