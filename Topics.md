@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| April 18th     | Python command line programs with Click              | Sebastian Stammler                  |
 | May 16th       | Pickle/Serialization                                 | Martin Kerscher                     |
 | May 30th       | Visualization                                        | Luca Sala                           |
 | June 13th      | Augmented Reality on Science Posters                 | Tommaso Grassi                      |
@@ -19,6 +18,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| April 18th     | Click | Command line programs with Click              | Sebastian Stammler                  | [Documentation](https://click.palletsprojects.com/), [Recording](https://cast.itunes.uni-muenchen.de/clips/qNR4fsdJqL/vod/online.html) |
 | Feb  7th, 2023 | Moodle | Implenting and running courses via LMU Moodle | Nico Hamaus / Jochen Weller         | [Recording](https://cast.itunes.uni-muenchen.de/clips/TG1seZVDSk/vod/online.html) |
 | Jan 24th, 2023 | Memoization | How to speed up often called functions  | Stefan Heigl | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_01_24_memoization.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/a17tLTtELs/vod/online.html) |
 | Jan 10th, 2023 | Plotly.js        | Interactive plots for your website | Ludwig Böss | [Recording](https://cast.itunes.uni-muenchen.de/clips/9mng1Rbqxw/vod/online.html) |
