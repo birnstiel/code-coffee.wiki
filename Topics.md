@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| May 16th       | Pickle/Serialization                                 | Martin Kerscher                     |
 | May 30th       | Visualization                                        | Luca Sala                           |
 | June 13th      | Augmented Reality on Science Posters                 | Tommaso Grassi                      |
 | June 27th      | OpenMP                                               | Tommy Chi Ho Lau                    |
@@ -18,6 +17,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| May 16th       | Pickle | Reusable calculations using serialisation with pickle                                 | Martin Kerscher                     | [Recording](https://cast.itunes.uni-muenchen.de/clips/C1l4mvTIjT/vod/online.html) |
 | April 18th     | Click | Command line programs with Click              | Sebastian Stammler                  | [Documentation](https://click.palletsprojects.com/), [Recording](https://cast.itunes.uni-muenchen.de/clips/qNR4fsdJqL/vod/online.html) |
 | Feb  7th, 2023 | Moodle | Implenting and running courses via LMU Moodle | Nico Hamaus / Jochen Weller         | [Recording](https://cast.itunes.uni-muenchen.de/clips/TG1seZVDSk/vod/online.html) |
 | Jan 24th, 2023 | Memoization | How to speed up often called functions  | Stefan Heigl | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_01_24_memoization.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/a17tLTtELs/vod/online.html) |
