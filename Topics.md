@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
-| June 13th      | Visualization                                        | Luca Sala                           |
 | June 27th      | OpenMP                                               | Tommy Chi Ho Lau                    |
 | July 11th      | TBA                                                  | TBA                                 |
 | July 25th      | Software as product & Databricks                     | TNG                                 |
@@ -16,6 +15,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| June 13th      | VisIt & ParaView | Introduction to data visualization with VisIt and ParaView |Luca Sala | [Recording](https://cast.itunes.uni-muenchen.de/clips/WyyF1vN2E0/vod/online.html) |
 | May 30th       | AR.js | Augmented Reality on Science Posters                 | Tommaso Grassi                      | [Slides](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_05_30_AR_posters.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/b7luCnOpQW/vod/online.html) |
 | May 16th       | Pickle | Reusable calculations using serialisation with pickle                                 | Martin Kerscher                     | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_05_17_pickle/pickle.pdf), [Examples (.zip)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_05_17_pickle/examples.zip), [Recording](https://cast.itunes.uni-muenchen.de/clips/C1l4mvTIjT/vod/online.html) |
 | April 18th     | Click | Command line programs with Click              | Sebastian Stammler                  | [Documentation](https://click.palletsprojects.com/), [Recording](https://cast.itunes.uni-muenchen.de/clips/qNR4fsdJqL/vod/online.html) |
