@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Topic                                                | Speaker                             |
 |:---------------|:-----------------------------------------------------|:------------------------------------|
 | June 27th      | OpenMP                                               | Tommy Chi Ho Lau                    |
-| July 11th      | TBA                                                  | TBA                                 |
+| July 11th      | Introduction to Glue                                 | Ralf Konietzka                      |
 | July 25th      | Software as product & Databricks                     | TNG                                 |
 
 
