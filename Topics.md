@@ -4,16 +4,16 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date           | Topic                                                | Speaker                             |
-|:---------------|:-----------------------------------------------------|:------------------------------------|
-| July 11th      | Introduction to Glue                                 | Ralf Konietzka                      |
-| July 25th      | Software as product & Databricks                     | TNG                                 |
+| Date           | Topic                                                | Speaker                                    |
+|:---------------|:-----------------------------------------------------|:-------------------------------------------|
+| July 25th      | Your software as a product                           | Maximilian Imgrund & Wolfgang Mehner (TNG) |
 
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| July 11th      | glue             | Introduction into the glue visualization software | Ralf Konietzka                             | |
 | June 27th      | OpenMP           | Shared-memory parallelization with OpenMP | Tommy Chi Ho Lau | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_06_27_openmp.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/5DaHBDAZ7y/vod/online.html) |
 | June 13th      | VisIt & ParaView | Introduction to data visualization with VisIt and ParaView |Luca Sala | [Recording](https://cast.itunes.uni-muenchen.de/clips/WyyF1vN2E0/vod/online.html) |
 | May 30th       | AR.js | Augmented Reality on Science Posters                 | Tommaso Grassi                      | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_05_30_AR_posters.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/b7luCnOpQW/vod/online.html) |
