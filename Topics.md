@@ -6,13 +6,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| July 25th      | Your software as a product                           | Maximilian Imgrund & Wolfgang Mehner (TNG) |
+| TBA            | TBA                                                  | TBA                                        |
 
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| July 25th      | Your software as a product |  | Maximilian Imgrund & Wolfgang Mehner (TNG) | |
 | July 11th      | glue             | Introduction to the glue visualization software | Ralf Konietzka                             | |
 | June 27th      | OpenMP           | Shared-memory parallelization with OpenMP | Tommy Chi Ho Lau | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_06_27_openmp.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/5DaHBDAZ7y/vod/online.html) |
 | June 13th      | VisIt & ParaView | Introduction to data visualization with VisIt and ParaView |Luca Sala | [Recording](https://cast.itunes.uni-muenchen.de/clips/WyyF1vN2E0/vod/online.html) |
