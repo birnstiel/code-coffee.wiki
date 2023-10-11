@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| TBA            | TBA                                                  | TBA                                        |
+| Oct 23         | Speed Dating: AI Tools                               | Everyone                                   |
 
 
 ## Previous Topics
