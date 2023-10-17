@@ -6,8 +6,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 23         | Speed Dating: AI Tools                               | Everyone                                   |
-
+| Oct 23         | AI Tools in Science (Speed Dating)                   | Discussion                                 |
+| Nov 6          | TBA                                                  | TBA                                        |
+| Nov 13         | TBA                                                  | TBA                                        |
+| Nov 27         | TBA                                                  | TBA                                        |
+| Dec 11         | TBA                                                  | TBA                                        |
+| Jan 15         | TBA                                                  | TBA                                        |
+| Jan 29         | TBA                                                  | TBA                                        |
+| Feb 12         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
