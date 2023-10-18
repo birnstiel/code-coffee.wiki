@@ -8,7 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Oct 23         | AI Tools in Science (Speed Dating)                   | Discussion                                 |
 | Nov 6          | PyTorch                                              | Sebastian Stammler                         |
-| Nov 13         | TBA                                                  | TBA                                        |
+| Nov 13         | Reproducible environments with GNU Guix              | Iliya Tikhonenko                           |
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
 | Dec 11         | Python modules (Speed Dating)                        | Discussion                                 |
 | Jan 15         | TBA                                                  | TBA                                        |
