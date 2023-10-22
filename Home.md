@@ -10,4 +10,4 @@ To be added to our mailing list, go to [the mailing list website](http://www.usm
 
 ## Calendar
 
-You can access or subscribe to the [Code Coffee calendar here](https://cloud.physik.lmu.de/index.php/apps/calendar/p/mewymEcRcZSxYrBb).
+You can access or subscribe to the [Code Coffee calendar](https://cloud.physik.lmu.de/index.php/apps/calendar/p/mewymEcRcZSxYrBb) here.
