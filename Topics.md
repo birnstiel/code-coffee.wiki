@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 6          | Introduction to PyTorch                              | Sebastian Stammler                         |
 | Nov 13         | Reproducible environments with GNU Guix              | Iliya Tikhonenko                           |
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
-| Dec 11         | Python modules (Speed Dating)                        | [volunteer here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
+| Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | TBA                                                  | TBA                                        |
 | Jan 29         | TBA                                                  | TBA                                        |
 | Feb 12         | TBA                                                  | TBA                                        |
