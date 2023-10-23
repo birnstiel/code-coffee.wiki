@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 23         | AI Tools in Science (Speed Dating)                   | Discussion                                 |
 | Nov 6          | Introduction to PyTorch                              | Sebastian Stammler                         |
 | Nov 13         | Reproducible environments with GNU Guix              | Iliya Tikhonenko                           |
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
@@ -19,6 +18,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Oct 23         | AI Tools in Science                                      | Speed Dating | Discussion | [Recording](https://cast.itunes.uni-muenchen.de/clips/HpWoju1gjA/vod/online.html) |
 | July 25th      | Your software as a product |  | Maximilian Imgrund & Wolfgang Mehner (TNG) | |
 | July 11th      | glue             | Introduction to the glue visualization software | Ralf Konietzka                             | |
 | June 27th      | OpenMP           | Shared-memory parallelization with OpenMP | Tommy Chi Ho Lau | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/raw/master/presentations/2023_06_27_openmp.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/5DaHBDAZ7y/vod/online.html) |
