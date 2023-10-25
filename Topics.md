@@ -6,12 +6,16 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
+| Oct 30         | Model fitting using MCMC                             | Geray Karademir                            |
 | Nov 6          | Introduction to PyTorch                              | Sebastian Stammler                         |
 | Nov 13         | Reproducible environments with GNU Guix              | Iliya Tikhonenko                           |
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
+| Dec 4          | TBA                                                  | TBA                                        |
 | Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | TBA                                                  | TBA                                        |
+| Jan 21         | TBA                                                  | TBA                                        |
 | Jan 29         | TBA                                                  | TBA                                        |
+| Feb 4          | TBA                                                  | TBA                                        |
 | Feb 12         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
