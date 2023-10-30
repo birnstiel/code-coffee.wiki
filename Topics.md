@@ -12,7 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Dec 4          | Nextcloud                                            | Stefan Heigl                               |
 | Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | TBA                                                  | TBA                                        |
-| Jan 21         | TBA                                                  | TBA                                        |
+| Jan 21         | Quarto                                               | Giovanni Picogna                           |
 | Jan 29         | TBA                                                  | TBA                                        |
 | Feb 4          | TBA                                                  | TBA                                        |
 | Feb 12         | TBA                                                  | TBA                                        |
