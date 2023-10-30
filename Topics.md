@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 30         | Model fitting using MCMC                             | Geray Karademir                            |
 | Nov 6          | Introduction to PyTorch                              | Sebastian Stammler                         |
 | Nov 13         | Reproducible environments with GNU Guix              | Iliya Tikhonenko                           |
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
@@ -22,6 +21,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Oct 30         | Model fitting using MCMC                                 | Markov chain Monte Carlo  | Geray Karademir                            | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_10_30_MCMC.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/PD22ZlhC0f/vod/online.html) |
 | Oct 23         | AI Tools in Science                                      | Speed Dating | Discussion | [Recording](https://cast.itunes.uni-muenchen.de/clips/HpWoju1gjA/vod/online.html) |
 | July 25th      | Your software as a product |  | Maximilian Imgrund & Wolfgang Mehner (TNG) | |
 | July 11th      | glue             | Introduction to the glue visualization software | Ralf Konietzka                             | |
