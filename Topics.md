@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Topic                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
-| Dec 4          | Nextcloud                                            | Stefan Heigl                               |
+| Dec 4          | Science Week                                         | no Code Coffee                             |
 | Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | TBA                                                  | TBA                                        |
 | Jan 22         | Quarto                                               | Giovanni Picogna                           |
