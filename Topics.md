@@ -4,7 +4,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date           | Topic                                                | Speaker                                    |
+| Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Nov 27         | Mixed-language programming with MPI                  | Tommy Chi Ho Lau                           |
 | Dec 4          | no Code Coffee                                       | ORIGINS Science Wekk                       |
@@ -19,6 +19,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Nov 27         | Mixed-language programming with MPI                      | Tommy Chi Ho Lau                           | |
 | Nov 13         | GNU Guix | Reproducible environments with GNU Guix       | Iliya Tikhonenko                           | [Presentation](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_11_13_guix.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pcQRspNIfO/vod/online.html) |
 | Nov 6          | PyTorch  | Introduction to PyTorch                       | Sebastian Stammler                         | [Repository](https://github.com/stammler/ml_intro), [Recording](https://cast.itunes.uni-muenchen.de/clips/sknrOdYTz2/vod/online.html) |
 | Oct 30         | Model fitting using MCMC                                 | Markov chain Monte Carlo  | Geray Karademir                            | [Notebook](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_10_30_MCMC.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/PD22ZlhC0f/vod/online.html) |
