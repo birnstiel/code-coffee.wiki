@@ -6,7 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Dec 4          | no Code Coffee                                       | ORIGINS Science Wekk                       |
+| Dec 4          | no Code Coffee                                       | ORIGINS Science Week                       |
 | Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | Nextcloud                                            | Stefan Heigl                               |
 | Jan 22         | Quarto                                               | Giovanni Picogna                           |
