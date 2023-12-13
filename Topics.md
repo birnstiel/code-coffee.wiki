@@ -7,7 +7,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Dec 4          | no Code Coffee                                       | ORIGINS Science Week                       |
-| Dec 11         | Python modules (Speed Dating)                        | [Sign up here](https://cloud.physik.lmu.de/index.php/s/qJx9oXLTD3k6XsF)                                 |
 | Jan 15         | Nextcloud                                            | Stefan Heigl                               |
 | Jan 22         | Quarto                                               | Giovanni Picogna                           |
 | Jan 29         | Meson                                                | León-Alexander Hühn                        |
@@ -18,6 +17,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Dec 11         | Python modules                                           | Speed Dating                               | Discussion | [Recording](https://cast.itunes.uni-muenchen.de/clips/CcwK89lvQ1/vod/online.html) |
 | Nov 27         | Mixed-language programming with MPI                      | MPI                                        | Tommy Chi Ho Lau                           | [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2023_11_27_mpi), [Recording](https://cast.itunes.uni-muenchen.de/clips/3LZp3KXIrc/vod/online.html) |
 | Nov 13         | GNU Guix | Reproducible environments with GNU Guix       | Iliya Tikhonenko                           | [Presentation](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_11_13_guix.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pcQRspNIfO/vod/online.html) |
 | Nov 6          | PyTorch  | Introduction to PyTorch                       | Sebastian Stammler                         | [Repository](https://github.com/stammler/ml_intro), [Recording](https://cast.itunes.uni-muenchen.de/clips/sknrOdYTz2/vod/online.html) |
