@@ -6,8 +6,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Dec 4          | no Code Coffee                                       | ORIGINS Science Week                       |
-| Jan 15         | Nextcloud                                            | Stefan Heigl                               |
+| Jan 15         | Cartopy / healpy                                     | Stefan Heigl                               |
 | Jan 22         | Quarto                                               | Giovanni Picogna                           |
 | Jan 29         | Meson                                                | León-Alexander Hühn                        |
 | Feb 4          | TBA                                                  | TBA                                        |
