@@ -6,16 +6,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Jan 15         | Cartopy / healpy                                     | Stefan Heigl                               |
 | Jan 22         | Quarto                                               | Giovanni Picogna                           |
 | Jan 29         | Meson                                                | León-Alexander Hühn                        |
-| Feb 4          | TBA                                                  | TBA                                        |
-| Feb 12         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jan 15         | Cartopy / healpy                                         | Map projections                            | Stefan Heigl                               | [Slides (.html)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_01_15_cartopy_healpy.html), [Recording](https://cast.itunes.uni-muenchen.de/clips/Qeo3V3wCND/vod/online.html) |
 | Dec 11         | Python modules                                           | Speed Dating                               | Discussion | [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2023_12_11_python_speeddating), [Recording](https://cast.itunes.uni-muenchen.de/clips/CcwK89lvQ1/vod/online.html) |
 | Nov 27         | Mixed-language programming with MPI                      | MPI                                        | Tommy Chi Ho Lau                           | [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2023_11_27_mpi), [Recording](https://cast.itunes.uni-muenchen.de/clips/3LZp3KXIrc/vod/online.html) |
 | Nov 13         | GNU Guix | Reproducible environments with GNU Guix       | Iliya Tikhonenko                           | [Presentation](https://github.com/birnstiel/code-coffee/blob/master/presentations/2023_11_13_guix.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pcQRspNIfO/vod/online.html) |
