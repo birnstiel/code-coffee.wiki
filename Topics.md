@@ -6,7 +6,13 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Jan 29         | Meson                                                | León-Alexander Hühn                        |
+| Apr 22         | Meson                                                | León-Alexander Hühn                        |
+| May 6          | TBA                                                  | TBA                                        |
+| May 20         | TBA                                                  | TBA                                        |
+| Jun 3          | TBA                                                  | TBA                                        |
+| Jun 17         | TBA                                                  | TBA                                        |
+| Jul 1          | TBA                                                  | TBA                                        |
+| Jul 15         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
