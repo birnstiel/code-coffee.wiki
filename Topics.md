@@ -12,7 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 27         | TBA                                                  | TBA                                        |
 | Jun 3          | TBA                                                  | TBA                                        |
 | Jun 17         | TBA                                                  | TBA                                        |
-| Jul 1          | Kokko                                                | Miha Cernetic                              |
+| Jul 1          | Kokkos                                               | Miha Cernetic                              |
 | Jul 15         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
