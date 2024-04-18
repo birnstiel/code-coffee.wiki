@@ -8,7 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Apr 22         | Meson                                                | León-Alexander Hühn                        |
 | May 6          | Continuous Integration at LRZ GitLab                 | Geray Karademir                            |
-| May 13         | TBA                                                  | TBA                                        |
+| May 13         | Sphinx                                               | Sebastian Stammler                         |
 | May 27         | Gaussian Processes                                   | Markus Rau                                 |
 | Jun 3          | TBA                                                  | TBA                                        |
 | Jun 17         | TBA                                                  | TBA                                        |
