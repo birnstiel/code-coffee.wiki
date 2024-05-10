@@ -6,19 +6,20 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Apr 22         | Meson                                                | León-Alexander Hühn                        |
+| Apr 22         | Introduction to the Meson Build System               | León-Alexander Hühn                        |
 | May 6          | Continuous Integration at LRZ GitLab                 | Geray Karademir                            |
-| May 13         | Sphinx                                               | Sebastian Stammler                         |
+| May 13         | Building Documentations with Sphinx                  | Sebastian Stammler                         |
 | May 27         | Gaussian Processes                                   | Markus Rau                                 |
 | Jun 3          | TBA                                                  | TBA                                        |
 | Jun 17         | TBA                                                  | TBA                                        |
 | Jul 1          | Kokkos                                               | Miha Cernetic                              |
-| Jul 15         | TBA                                                  | TBA                                        |
+| Jul 15         | Introduction to the Julia Programming Language       | Ludwig Böss                                |
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| May 6          | LRZ GitLab                                               | Continuous Integration at LRZ GitLab                 | Geray Karademir | [Slides](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_05_06_CICD.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/R9VjbumzY7/vod/online.html) |
 | Apr 22         | Meson                                                    | Introduction to the Meson Build System     |León-Alexander Hühn                        | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_04_22_Meson.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pGcDMD1ZWy/vod/online.html) |
 | Jan 22         | Quarto                                                   | Open-source publishing                     | Giovanni Picogna                           | [Repository](https://github.com/GiovanniPicogna/quarto-presentation), [Recording](https://cast.itunes.uni-muenchen.de/clips/y1mCgq1sNM/vod/online.html) |
 | Jan 15         | Cartopy / healpy                                         | Map projections                            | Stefan Heigl                               | [Slides (.html)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_01_15_cartopy_healpy.html), [Recording](https://cast.itunes.uni-muenchen.de/clips/Qeo3V3wCND/vod/online.html) |
