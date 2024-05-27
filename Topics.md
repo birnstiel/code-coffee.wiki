@@ -11,7 +11,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 13         | Building Documentations with Sphinx                  | Sebastian Stammler                         |
 | May 27         | Gaussian Processes                                   | Markus Rau                                 |
 | Jun 10         | TBA                                                  | TBA                                        |
-| Jul 1          | Kokkos                                               | Miha Cernetic                              |
+| TBA            | Kokkos                                               | Miha Cernetic                              |
 | Jul 15         | Introduction to the Julia Programming Language       | Ludwig Böss                                |
 
 ## Previous Topics
