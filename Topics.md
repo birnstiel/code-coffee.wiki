@@ -10,8 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 6          | Continuous Integration at LRZ GitLab                 | Geray Karademir                            |
 | May 13         | Building Documentations with Sphinx                  | Sebastian Stammler                         |
 | May 27         | Gaussian Processes                                   | Markus Rau                                 |
-| Jun 3          | TBA                                                  | TBA                                        |
-| Jun 17         | TBA                                                  | TBA                                        |
+| Jun 10         | TBA                                                  | TBA                                        |
 | Jul 1          | Kokkos                                               | Miha Cernetic                              |
 | Jul 15         | Introduction to the Julia Programming Language       | Ludwig Böss                                |
 
@@ -19,6 +18,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| May 27         | Gaussian Processes                                       | Gaussian Processes: the pocket-knife of statistical modelling | Markus Rau | [Recording](https://cast.itunes.uni-muenchen.de/clips/WMqSBVXToU/vod/online.html), [Website](https://distill.pub/2019/visual-exploration-gaussian-processes/) |
 | May 13         | Sphinx                                                   | Building Documentations with Sphinx                  | Sebastian Stammler | [Repository](https://github.com/stammler/demorepo), [Recording](https://cast.itunes.uni-muenchen.de/clips/MG4jze7oyR/vod/online.html) |
 | May 6          | LRZ GitLab                                               | Continuous Integration at LRZ GitLab                 | Geray Karademir | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_05_06_CICD.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/R9VjbumzY7/vod/online.html) |
 | Apr 22         | Meson                                                    | Introduction to the Meson Build System     |León-Alexander Hühn                        | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_04_22_Meson.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/pGcDMD1ZWy/vod/online.html) |
