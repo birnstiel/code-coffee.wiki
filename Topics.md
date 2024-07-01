@@ -10,9 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 6          | Continuous Integration at LRZ GitLab                 | Geray Karademir                            |
 | May 13         | Building Documentations with Sphinx                  | Sebastian Stammler                         |
 | May 27         | Gaussian Processes                                   | Markus Rau                                 |
-| Jun 10         | TBA                                                  | TBA                                        |
-| TBA            | Kokkos                                               | Miha Cernetic                              |
-| Jul 15         | Introduction to the Julia Programming Language       | Ludwig Böss                                |
+| Jul 8          | Introduction to the Julia Programming Language       | Ludwig Böss                                |
 
 ## Previous Topics
 
