@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 4          | Z shell                                              | Stefan Heigl                               |
 | Nov 18         | ORIGINS Science Week                                 | ---                                        |
 | Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
-| Dec 9          | TBA                                                  | Speed Dating                               |
+| Dec 9          | LaTeX                                                | Speed Dating                               |
 | Jan 13         | TBA                                                  | TBA                                        |
 | Jan 27         | TBA                                                  | TBA                                        |
 | Feb 10         | TBA                                                  | TBA                                        |
