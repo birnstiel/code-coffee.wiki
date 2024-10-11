@@ -9,9 +9,11 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 21         | Computing Resources at LMU                           | Asmita Bhandare & Til Birnstiel            |
 | Nov 4          | Z shell                                              | Stefan Heigl                               |
 | Nov 18         | ORIGINS Science Week                                 | ---                                        |
-| Dec 2          | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
+| Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
+| Dec 9          | TBA                                                  | TBA                                        |
 | Jan 13         | TBA                                                  | TBA                                        |
 | Jan 27         | TBA                                                  | TBA                                        |
+| Feb 10         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
