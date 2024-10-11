@@ -6,11 +6,12 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Apr 22         | Introduction to the Meson Build System               | León-Alexander Hühn                        |
-| May 6          | Continuous Integration at LRZ GitLab                 | Geray Karademir                            |
-| May 13         | Building Documentations with Sphinx                  | Sebastian Stammler                         |
-| May 27         | Gaussian Processes                                   | Markus Rau                                 |
-| Jul 8          | Introduction to the Julia Programming Language       | Ludwig Böss                                |
+| Oct 21         | Computing Resources at LMU                           | Asmita Bhandare & Til Birnstiel            |
+| Nov 4          | Z shell                                              | Stefan Heigl                               |
+| Nov 18         | ORIGINS Science Week                                 | ---                                        |
+| Dec 2          | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
+| Jan 13         | TBA                                                  | TBA                                        |
+| Jan 27         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
