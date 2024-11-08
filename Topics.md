@@ -11,7 +11,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 18         | ORIGINS Science Week                                 | ---                                        |
 | Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
 | Dec 9          | LaTeX                                                | Speed Dating                               |
-| Jan 13         | TBA                                                  | TBA                                        |
+| Jan 13         | Dask                                                 | Luca Sala                                  |
 | Jan 27         | TBA                                                  | TBA                                        |
 | Feb 10         | TBA                                                  | TBA                                        |
 
