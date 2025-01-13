@@ -12,13 +12,14 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
 | Dec 9          | LaTeX                                                | Speed Dating                               |
 | Jan 13         | Dask                                                 | Luca Sala                                  |
-| Jan 27         | TBA                                                  | TBA                                        |
+| Jan 27         | Pixi                                                 | Robert Redl & Til Birnstiel                |
 | Feb 10         | TBA                                                  | TBA                                        |
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jan 13         | Dask                                                     | Parellelism in Pythin with Dask            | Luca Sala                                  | [Recording](https://cast.itunes.uni-muenchen.de/clips/yMUVE9RICQ/vod/online.html) |
 | Dec 9          | LaTeX                                                    | Speed Dating                               | Discussion | [Recording](https://cast.itunes.uni-muenchen.de/clips/X4PfAZ58Zb/vod/online.html) |
 | Nov 25         | OpenMP / OpenACC                                         | The Easy Ways to GPU Programming | Giovanni Tedeschi                          | [Slides](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_11_25_openacc_openmp/CodeCoffee25112024.pdf), [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2024_11_25_openacc_openmp), [Recording](https://cast.itunes.uni-muenchen.de/clips/a614IEyQwK/vod/online.html) |
 | Nov 4          | Z shell                                                  | Z shell, and why you should use it instead of bash | Stefan Heigl                               | [Recording](https://cast.itunes.uni-muenchen.de/clips/SZ6KEwYGE4/vod/online.html) |
