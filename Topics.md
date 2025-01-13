@@ -13,7 +13,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Dec 9          | LaTeX                                                | Speed Dating                               |
 | Jan 13         | Dask                                                 | Luca Sala                                  |
 | Jan 27         | Pixi                                                 | Robert Redl & Til Birnstiel                |
-| Feb 10         | TBA                                                  | TBA                                        |
+| Feb 10         | Hugo + github/gitlab pages                           | Alexandros Ziampras                        |
 
 ## Previous Topics
 
