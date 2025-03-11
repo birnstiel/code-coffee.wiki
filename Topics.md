@@ -12,7 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
 | Dec 9          | LaTeX                                                | Speed Dating                               |
 | Jan 13         | Dask                                                 | Luca Sala                                  |
-| Jan 27         | Pixi                                                 | Robert Redl & Til Birnstiel                |
+| Jan 27         | [Pixi](https://birnstiel.github.io/pixi101)          | Robert Redl & Til Birnstiel                |
 | Feb 10         | Hugo + github/gitlab pages                           | Alexandros Ziampras                        |
 
 ## Previous Topics
