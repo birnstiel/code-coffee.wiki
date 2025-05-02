@@ -12,13 +12,13 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 25         | OpenMP / OpenACC                                     | Giovanni Tedeschi                          |
 | Dec 9          | LaTeX                                                | Speed Dating                               |
 | Jan 13         | Dask                                                 | Luca Sala                                  |
-| Feb 10         | [Pixi](https://birnstiel.github.io/pixi101)          | Robert Redl & Til Birnstiel                |
 | TBA.           | Hugo + github/gitlab pages                           | Alexandros Ziampras                        |
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Feb 10         | pixi [Pixi](https://birnstiel.github.io/pixi101)              | a faster way to manage packages and environments | Robert Redl & Til Birnstiel                | [Presentation](https://birnstiel.github.io/pixi101), [Recording](https://cast.itunes.uni-muenchen.de/clips/6MNPnR2CNb/vod/online.html) |
 | Jan 13         | Dask                                                     | Parellelism in Pythin with Dask            | Luca Sala                                  | [Recording](https://cast.itunes.uni-muenchen.de/clips/yMUVE9RICQ/vod/online.html) |
 | Dec 9          | LaTeX                                                    | Speed Dating                               | Discussion | [Recording](https://cast.itunes.uni-muenchen.de/clips/X4PfAZ58Zb/vod/online.html) |
 | Nov 25         | OpenMP / OpenACC                                         | The Easy Ways to GPU Programming | Giovanni Tedeschi                          | [Slides](https://github.com/birnstiel/code-coffee/blob/master/presentations/2024_11_25_openacc_openmp/CodeCoffee25112024.pdf), [Material](https://github.com/birnstiel/code-coffee/tree/master/presentations/2024_11_25_openacc_openmp), [Recording](https://cast.itunes.uni-muenchen.de/clips/a614IEyQwK/vod/online.html) |
