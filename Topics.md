@@ -7,6 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | May 5th        | Scalability: Strong and weak scaling                 | Geray Karademir                            |
+| May 19th       | VS Code Extensions                                   | Speed Dating                               |
 
 ## Previous Topics
 
