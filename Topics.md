@@ -9,6 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 5th        | Scalability: Strong and weak scaling                 | Geray Karademir                            |
 | May 19th       | VS Code Extensions                                   | Speed Dating                               |
 | Jun 2nd        | Image Generation with InvokeAI                       | Sebastian Stammler                         |
+| Jul 14th       | showyourwork!                                        | Giovanni Picogna                           |
 
 ## Previous Topics
 
