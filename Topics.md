@@ -10,6 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 19th       | VS Code Extensions                                   | Speed Dating                               |
 | Jun 2nd        | Image Generation with InvokeAI                       | Sebastian Stammler                         |
 | Jul 14th       | showyourwork!                                        | Giovanni Picogna                           |
+| Jul 28th       | Build a Website with Hugo                            | Alex Ziampras                              |
 
 ## Previous Topics
 
