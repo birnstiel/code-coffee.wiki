@@ -6,8 +6,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 27th       | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
-| Nov 10th       | TBA                                                  | Zhaohuan Zhu (Univ. Las Vegas)             |
+| Oct 20th       | TBA                                                  | TBA                                        |
+| Nov 3rd        | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
 | Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
 | Dec 1st        | TBA                                                  | TBA                                        |
 | Dec 15th       | TBA                                                  | TBA                                        |
