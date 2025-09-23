@@ -6,7 +6,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                | Speaker                                    |
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 13th       | TBA                                                  | TBA                                        |
 | Oct 27th       | Introduction to CuPy & cuDF                          | Geray Karademir                            |
 | Nov 10th       | TBA                                                  | Zhaohuan Zhu                               |
 | Nov 24th       | TBA                                                  | TBA                                        |
