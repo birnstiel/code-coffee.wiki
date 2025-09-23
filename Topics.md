@@ -8,8 +8,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:---------------|:-----------------------------------------------------|:-------------------------------------------|
 | Oct 27th       | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
 | Nov 10th       | TBA                                                  | Zhaohuan Zhu (Univ. Las Vegas)             |
-| Nov 24th       | TBA                                                  | TBA                                        |
-| Dec 8th        | TBA                                                  | TBA                                        |
+| Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
+| Dec 1st        | TBA                                                  | TBA                                        |
 | Jan 12th       | TBA                                                  | TBA                                        |
 | Jan 26th       | TBA                                                  | TBA                                        |
 
