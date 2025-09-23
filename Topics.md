@@ -10,6 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 10th       | TBA                                                  | Zhaohuan Zhu (Univ. Las Vegas)             |
 | Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
 | Dec 1st        | TBA                                                  | TBA                                        |
+| Dec 15th       | TBA                                                  | TBA                                        |
 | Jan 12th       | TBA                                                  | TBA                                        |
 | Jan 26th       | TBA                                                  | TBA                                        |
 
