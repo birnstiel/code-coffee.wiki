@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 3rd        | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
 | Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
 | Dec 1st        | TBA                                                  | TBA                                        |
-| Dec 15th       | Speed Dating                                         | several speaker                            |
+| Dec 15th       | Speed Dating                                         | Several speakers                           |
 | Jan 12th       | TBA                                                  | TBA                                        |
 | Jan 26th       | TBA                                                  | TBA                                        |
 
