@@ -12,7 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Dec 1st        | TBA                                                  | TBA                                        |
 | Dec 15th       | Speed Dating                                         | Several speakers                           |
 | Jan 12th       | Introduction to Wolfram Mathematica                  | Daniel Karner (LMU)                        |
-| Jan 26th       | Manim                                                | Til Bornstiel (LMU)                        |
+| Jan 26th       | Manim                                                | Til Birnstiel (LMU)                        |
 
 ## Previous Topics
 
