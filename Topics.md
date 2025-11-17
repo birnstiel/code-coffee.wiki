@@ -9,8 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 20th       | Using Copilot in VS Code                             | Giovanni Picogna (LMU)                     |
 | Nov 3rd        | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
 | Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
-| Dec 1st        | TBA                                                  | TBA                                        |
-| Dec 15th       | Speed Dating                                         | Several speakers                           |
+| Dec 8th        | Speed Dating: Command Line Tools                     | Several speakers                           |
 | Jan 12th       | Introduction to Wolfram Mathematica                  | Daniel Karner (LMU)                        |
 | Jan 26th       | Manim                                                | Til Birnstiel (LMU)                        |
 
