@@ -4,19 +4,20 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 ## Scheduled Topics
 
-| Date           | Title                                                | Speaker                                    |
-|:---------------|:-----------------------------------------------------|:-------------------------------------------|
-| Oct 20th       | Using Copilot in VS Code                             | Giovanni Picogna (LMU)                     |
-| Nov 3rd        | Introduction to CuPy & cuDF                          | Geray Karademir (LMU)                      |
-| Nov 17th       | Introduction to Slurm                                | Malte Busmann (LMU)                        |
-| Dec 8th        | Speed Dating: Command Line Tools                     | Several speakers                           |
-| Jan 12th       | Introduction to Wolfram Mathematica                  | Daniel Karner (LMU)                        |
-| Jan 26th       | Manim                                                | Til Birnstiel (LMU)                        |
+| Date           | Title                                                  | Speaker                                    |
+|:---------------|:-------------------------------------------------------|:-------------------------------------------|
+| Oct 20th       | Using Copilot in VS Code                               | Giovanni Picogna (LMU)                     |
+| Nov 3rd        | Introduction to CuPy & cuDF                            | Geray Karademir (LMU)                      |
+| Nov 17th       | Submit, Sleep, and Conquer: Getting Started with SLURM | Malte Busmann (LMU)                        |
+| Dec 8th        | Speed Dating: Command Line Tools                       | Several speakers                           |
+| Jan 12th       | Introduction to Wolfram Mathematica                    | Daniel Karner (LMU)                        |
+| Jan 26th       | Introduction to Manim                                  | Til Birnstiel (LMU)                        |
 
 ## Previous Topics
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Nov 3rd              | CuPy & cuDF                 | How to accelerate Python with GPUs easily            | Geray Karademir (LMU)                     | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_11_03_CuPyCuDFetc/CuPyCuDFetc.pdf), [Notebook (.ipynb)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_11_03_CuPyCuDFetc/CuPy_example_notebook.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/1PLrBdIAoP/vod/online.html) |
 | Oct 20th             | GitHub Copilot              | Using Copilot in VS Code                             | Giovanni Picogna                          | [Recording](https://cast.itunes.uni-muenchen.de/clips/jNrwAOAxqT/vod/online.html) |
 | Jul 28th             | Hugo                        | Build a website with Hugo                            | Alex Ziampras                             | [Recording](https://cast.itunes.uni-muenchen.de/clips/aGEKcIUTtM/vod/online.html) | 
 | Jul 14th             | showyourwork!               | Workflow management tool for open science            | Giovanni Picogna                           | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_07_14_showyourwork.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/A5uSRDn9tR/vod/online.html) | 
