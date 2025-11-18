@@ -9,7 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 20th       | Using Copilot in VS Code                               | Giovanni Picogna (LMU)                     |
 | Nov 3rd        | Introduction to CuPy & cuDF                            | Geray Karademir (LMU)                      |
 | Nov 17th       | Submit, Sleep, and Conquer: Getting Started with SLURM | Malte Busmann (LMU)                        |
-| Dec 8th        | Speed Dating: Command Line Tools                       | Several speakers                           |
+| Dec 8th        | [Speed Dating: Command Line Tools](https://cloud.physik.lmu.de/index.php/s/nkwa8XaEEjTn5w4)                       | Several speakers                           |
 | Jan 12th       | Introduction to Wolfram Mathematica                    | Daniel Karner (LMU)                        |
 | Jan 26th       | Introduction to Manim                                  | Til Birnstiel (LMU)                        |
 
