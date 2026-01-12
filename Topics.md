@@ -9,7 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 20th       | Using Copilot in VS Code                               | Giovanni Picogna (LMU)                     |
 | Nov 3rd        | Introduction to CuPy & cuDF                            | Geray Karademir (LMU)                      |
 | Nov 17th       | Submit, Sleep, and Conquer: Getting Started with SLURM | Malte Busmann (LMU)                        |
-| Dec 8th        | [Speed Dating: Command Line Tools](https://cloud.physik.lmu.de/index.php/s/nkwa8XaEEjTn5w4)                       | Several speakers                           |
+| Dec 8th        | [Speed Dating: Command Line Tools](https://cloud.physik.lmu.de/index.php/s/nkwa8XaEEjTn5w4)         | Several speakers                           |
 | Jan 12th       | Introduction to Wolfram Mathematica                    | Daniel Karner (LMU)                        |
 | Jan 26th       | Introduction to Manim                                  | Til Birnstiel (LMU)                        |
 
@@ -17,7 +17,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
-| Dec 8t h             | Command Line Tools          |                                                      | Speed Dating                              | [Recording](https://cast.itunes.uni-muenchen.de/clips/1ucx80b1VE/vod/online.html) |
+| Jan 12th             | Mathematica                 | Introduction to Wolfram Mathematica                  | Daniel Karner (LMU)                       | [Recording](https://cast.itunes.uni-muenchen.de/clips/tFDHEU7DY9/vod/online.html) |
+| Dec 8th              | Command Line Tools          |                                                      | Speed Dating                              | [Recording](https://cast.itunes.uni-muenchen.de/clips/1ucx80b1VE/vod/online.html) |
 | Nov 17th             | SLURM                       | Submit, Sleep, and Conquer: Getting Started with SLURM | Malte Busmann (LMU)                     | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_11_17_SLURM.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/KP2BrS3wIL/vod/online.html) |
 | Nov 3rd              | CuPy & cuDF                 | How to accelerate Python with GPUs easily            | Geray Karademir (LMU)                     | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_11_03_CuPyCuDFetc/CuPyCuDFetc.pdf), [Notebook (.ipynb)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2025_11_03_CuPyCuDFetc/CuPy_example_notebook.ipynb), [Recording](https://cast.itunes.uni-muenchen.de/clips/1PLrBdIAoP/vod/online.html) |
 | Oct 20th             | GitHub Copilot              | Using Copilot in VS Code                             | Giovanni Picogna                          | [Recording](https://cast.itunes.uni-muenchen.de/clips/jNrwAOAxqT/vod/online.html) |
