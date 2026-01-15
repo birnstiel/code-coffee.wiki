@@ -11,7 +11,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 17th       | Submit, Sleep, and Conquer: Getting Started with SLURM | Malte Busmann (LMU)                        |
 | Dec 8th        | [Speed Dating: Command Line Tools](https://cloud.physik.lmu.de/index.php/s/nkwa8XaEEjTn5w4)         | Several speakers                           |
 | Jan 12th       | Introduction to Wolfram Mathematica                    | Daniel Karner (LMU)                        |
-| Jan 26th       | Weights & Biases                                       | Hans-Martin Ramsl (W&B)                    |
+| Jan 26th       | Weights & Biases                                       | Hans-Martin Ramsl (Weights & Biases)       |
 
 ## Previous Topics
 
