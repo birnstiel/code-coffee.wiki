@@ -7,7 +7,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Title                                                  | Speaker                                                       |
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
 | Apr 20th       | TBA                                                    | TBA                                                           |
-| May 4th        | TBA                                                    | TBA                                                           |
+| May 4th        | Profiling                                              | Geray Karademir (LMU)                                         |
 | May 18th       | Obsidian, Zetoro, Overleaf                             | Kim Weiskopf (LMU)                                            |
 | Jun 1st        | TBA                                                    | TBA                                                           |
 | Jun 8th        | TBA                                                    | TBA                                                           |
