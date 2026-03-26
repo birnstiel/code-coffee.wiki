@@ -11,7 +11,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 18th       | Obsidian, Zetoro, Overleaf                             | Kim Weiskopf (LMU)                                            |
 | Jun 1st        | TBA                                                    | TBA                                                           |
 | Jun 8th        | TBA                                                    | TBA                                                           |
-| Jun 29th       | TBA                                                    | TBA                                                           |
+| Jun 29th       | TBA                                                    | Speed Dating                                                  |
 | Jul 6th        | Manim                                                  | Til Birnstiel (LMU)                                           |
 | Jul 20th       | TBA                                                    | TBA                                                           |
 
