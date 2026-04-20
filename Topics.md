@@ -6,11 +6,10 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date           | Title                                                  | Speaker                                                       |
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
-| Apr 20th       | TBA                                                    | TBA                                                           |
 | May 4th        | Profiling                                              | Geray Karademir (LMU)                                         |
 | May 18th       | Obsidian, Zotero, Overleaf                             | Kim Weiskopf (LMU)                                            |
 | Jun 1st        | AI Agents: How we use them, how we cite them.          | Giovanni Picogna (LMU)                                        |
-| Jun 8th        | TBA                                                    | Speed Dating                                                  |
+| Jun 8th        | Productivity Tools and General Resources               | Speed Dating                                                  |
 | Jul 6th        | Manim                                                  | Til Birnstiel (LMU)                                           |
 | Jul 20th       | TBA                                                    | TBA                                                           |
 
