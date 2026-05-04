@@ -9,7 +9,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 4th        | Profiling                                              | Geray Karademir (LMU)                                         |
 | May 18th       | Obsidian, Zotero, Overleaf                             | Kim Weiskopf (LMU)                                            |
 | Jun 1st        | AI Agents: How we use them, how we cite them.          | Giovanni Picogna (LMU)                                        |
-| Jun 8th        | Productivity Tools and General Resources               | Speed Dating                                                  |
+| Jun 8th        | [Productivity Tools and General Resources](https://cloud.physik.lmu.de/index.php/s/HT6isjo7BeipbLT)               | Speed Dating                                                  |
 | Jul 6th        | Manim                                                  | Til Birnstiel (LMU)                                           |
 | Jul 20th       | TBA                                                    | Ralf Konietzka (CfA)                                          |
 
