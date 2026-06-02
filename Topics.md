@@ -8,7 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
 | May 4th        | Profiling                                              | Geray Karademir (LMU)                                         |
 | May 18th       | Obsidian, Zotero, Overleaf                             | Kim Weiskopf (LMU)                                            |
-| Jun 1st        | AI Agents, Done Right.                                | Giovanni Picogna (LMU)                                        |
+| Jun 1st        | AI Agents, Done Right.                                 | Giovanni Picogna (LMU)                                        |
 | Jun 8th        | [Productivity Tools and General Resources](https://cloud.physik.lmu.de/index.php/s/HT6isjo7BeipbLT)               | Speed Dating                                                  |
 | Jul 6th        | Manim                                                  | Til Birnstiel (LMU)                                           |
 | Jul 20th       | Ray-tracing through Cosmological Simulations           | Ralf Konietzka (CfA)                                          |
@@ -17,6 +17,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 
 | Date              | Topic                                                 | Description                                                  | Speaker                    | Material                                                                                                                        |
 |:------------------|:------------------------------------------------------|:-------------------------------------------------------------|:---------------------------|:--------------------------------------------------------------------------------------------------------------------------------|
+| Jun 1st              | AI                          | AI Agents, Done Right.                                 | Giovanni Picogna (LMU)                                        | [Website with material](https://giovannipicogna.github.io/lmu-usm-agent-template/) |
 | May 18th             | Obsidian, Zotero, Overleaf  | A Short Introduction to Obsidian, Zotero, Overleaf   | Kim Weiskopf (LMU)                                            | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2026_05_18_Obsidian_Zotero_Overleaf.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/oBDbNngc79/vod/online.html) |
 | May 4th              | Profiling                   | Understanding performance using SPACE-Timers         | Geray Karademir (LMU)                                         | [Slides (.pdf)](https://github.com/birnstiel/code-coffee/blob/master/presentations/2026_05_04_Profiling_SPACETimers.pdf), [Recording](https://cast.itunes.uni-muenchen.de/clips/VKpbic1i2s/vod/online.html) |
 | Jan 26th             | Weights & Biases            | Blackbox or black hole? Mastering MLOps with Weights & Biases | Hans Ramsl (Weights & Biases by CoreWeave)             | [Recording](https://cast.itunes.uni-muenchen.de/clips/Ol4AmionpR/vod/online.html) |
