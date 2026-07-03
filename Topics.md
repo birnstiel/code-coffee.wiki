@@ -10,7 +10,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | May 18th       | Obsidian, Zotero, Overleaf                             | Kim Weiskopf (LMU)                                            |
 | Jun 1st        | AI Agents, Done Right.                                 | Giovanni Picogna (LMU)                                        |
 | Jun 8th        | [Productivity Tools and General Resources](https://cloud.physik.lmu.de/index.php/s/HT6isjo7BeipbLT)               | Speed Dating                                                  |
-| Jul 6th        | Manim                                                  | Til Birnstiel (LMU)                                           |
+| Jul 6th        | Introducing Manim                                      | Til Birnstiel (LMU)                                           |
 | Jul 20th       | Ray-tracing through Cosmological Simulations           | Ralf Konietzka (CfA)                                          |
 
 ## Previous Topics
