@@ -11,7 +11,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 26th       | Syntax, Not Science: What LLMs make possible and what they quietly break | Nico Schuster (CPPM)                        |
 | Nov 9th        | 3D Animations with Blender                             | Sebastian Stammler (LMU)                                      |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
-| Dec 7th        | TBA                                                    | TBA                                                           |
+| Dec 7th        | TBA                                                    | Speed Dating                                                  |
 | Dec 21st       | TBA                                                    | TBA                                                           |
 | Jan 18th       | TBA                                                    | TBA                                                           |
 | Feb 1st        | TBA                                                    | TBA                                                           |
