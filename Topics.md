@@ -8,7 +8,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
 | Sep 16th       | Command Line AI Agents                                 | Tommy Chi Ho Lau (Univ. Chicago)                              |
 | Oct 12th       | TBA                                                    | TBA                                                           |
-| Oct 26th       | TBA                                                    | Nico Schuster                                                 |
+| Oct 26th       | Syntax, Not Science: What LLMs make possible and what they quietly break | Nico Schuster (CPPM)                        |
 | Nov 9th        | 3D Animations with Blender                             | Sebastian Stammler (LMU)                                      |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
 | Dec 7th        | TBA                                                    | TBA                                                           |
