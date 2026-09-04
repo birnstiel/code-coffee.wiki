@@ -13,7 +13,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
 | Dec 7th        | Speed Dating: TBA                                      | Speed Dating                                                  |
 | Dec 21st       | TBA                                                    | TBA                                                           |
-| Jan 18th       | TBA                                                    | TBA                                                           |
+| Jan 18th       | Running LLMs locally                                   | Tommaso Grassi (MPE)                                          |
 | Feb 1st        | TBA                                                    | TBA                                                           |
 
 ## Previous Topics
