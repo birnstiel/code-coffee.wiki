@@ -7,13 +7,13 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Title                                                  | Speaker                                                       |
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
 | Sep 16th       | Claude Code: 24/7 research assistant                   | Tommy Chi Ho Lau (Univ. Chicago)                              |
-| Oct 12th       | TBA                                                    | TBA                                                           |
+| Oct 12th       | opencode and local LLMs                                                    | Til Birnstiel (LMU)                                                           |
 | Oct 26th       | Syntax, Not Science: What LLMs make possible and what they quietly break | Nico Schuster (CPPM)                        |
 | Nov 9th        | 3D Animations with Blender                             | Sebastian Stammler (LMU)                                      |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
 | Dec 7th        | Speed Dating: TBA                                      | Speed Dating                                                  |
 | Dec 21st       | TBA                                                    | TBA                                                           |
-| Jan 18th       | Running LLMs locally                                   | Tommaso Grassi (MPE)                                          |
+| Jan 18th       | JAX                                   | Tommaso Grassi (MPE)                                          |
 | Feb 1st        | TBA                                                    | TBA                                                           |
 
 ## Previous Topics
