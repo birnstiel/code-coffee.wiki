@@ -7,7 +7,8 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Date           | Title                                                  | Speaker                                                       |
 |:---------------|:-------------------------------------------------------|:--------------------------------------------------------------|
 | Sep 16th       | Claude Code: 24/7 research assistant                   | Tommy Chi Ho Lau (Univ. Chicago)                              |
-| Oct 12th       | opencode and local LLMs                                                    | Til Birnstiel (LMU)                                                           |
+| Oct 12th       | opencode and local LLMs                                | Til Birnstiel (LMU)                                           |
+| Oct 19th       | Farewell to ADS and hi to SciX                         | Rohan Rahatgaonkar (PUC Chile)                                |
 | Oct 26th       | Syntax, Not Science: What LLMs make possible and what they quietly break | Nico Schuster (CPPM)                        |
 | Nov 9th        | 3D Animations with Blender                             | Sebastian Stammler (LMU)                                      |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
