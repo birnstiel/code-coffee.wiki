@@ -12,7 +12,7 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Oct 26th       | Syntax, Not Science: What LLMs make possible and what they quietly break | Nico Schuster (CPPM)                        |
 | Nov 9th        | Harnessing the Harness: Keeping your AI agents on a short leash | Sebastian Stammler (LMU)                             |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
-| Dec 7th        | Speed Dating: TBA                                      | Speed Dating                                                  |
+| Dec 7th        | Speed Dating: Santa's Little Helper                    | Speed Dating                                                  |
 | Dec 21st       | TBA                                                    | TBA                                                           |
 | Jan 18th       | JAX                                   | Tommaso Grassi (MPE)                                          |
 | Feb 1st        | TBA                                                    | TBA                                                           |
