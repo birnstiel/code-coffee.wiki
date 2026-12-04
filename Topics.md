@@ -13,7 +13,6 @@ Here, we can keep track of the topics. Put possible future topics in the *Sugges
 | Nov 9th        | Harnessing the Harness: Keeping your AI agents on a short leash | Sebastian Stammler (LMU)                             |
 | Nov 23rd       | Computing resources & IT infrastructure at USM and RBG | Fabian Jakub (LMU)                                            |
 | Dec 7th        | Speed Dating: Santa's Little Helper                    | Speed Dating ([sign up here](https://cloud.physik.lmu.de/index.php/s/bz4agtbdYEzJZsa))                                                  |
-| Dec 21st       | TBA                                                    | TBA                                                           |
 | Jan 18th       | JAX                                   | Tommaso Grassi (MPE)                                          |
 | Feb 1st        | TBA                                                    | TBA                                                           |
 
